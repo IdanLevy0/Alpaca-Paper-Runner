@@ -1,11 +1,11 @@
 {
- "last_crypto_rebalance": "2026-11-29",
+ "last_crypto_rebalance": "2026-11-30",
  "last_rebalance": "2026-11-27",
  "sleeves": {
   "B003:btc_tom_m4_p2": {
-   "invested": 10048.83,
+   "invested": 9961.55,
    "shares": {
-    "BTC/USD": 0.1659256
+    "BTC/USD": 0.164467775
    },
    "slice_pct": 0.1
   },
