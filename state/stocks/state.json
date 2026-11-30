@@ -402,8 +402,76 @@
    0.005138202803815955
   ]
  },
- "done_slots": [],
- "positions": [],
+ "done_slots": [
+  11
+ ],
+ "positions": [
+  {
+   "sym": "WMT",
+   "qty": 30,
+   "entry": 129.212334,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-11-30T15:30:40Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-11-30T17:30:00Z",
+   "stop": 127.85261679274102,
+   "stop_order_id": "47dd84c0-aa63-4dc2-ae90-2a6fe3dd4cdc",
+   "z": -4.97
+  },
+  {
+   "sym": "EBAY",
+   "qty": 35,
+   "entry": 109.244,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-11-30T15:30:40Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-11-30T17:30:00Z",
+   "stop": 107.47595806792073,
+   "stop_order_id": "43398852-cb5e-4936-b9fd-d6a7d28650af",
+   "z": -4.48
+  },
+  {
+   "sym": "VZ",
+   "qty": 84,
+   "entry": 46.57,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-11-30T15:30:40Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-11-30T17:30:00Z",
+   "stop": 46.11712997431546,
+   "stop_order_id": "d38098aa-13df-4ec8-ac35-a8a4593ab3fa",
+   "z": -3.35
+  },
+  {
+   "sym": "KR",
+   "qty": 58,
+   "entry": 67.33,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-11-30T15:30:40Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-11-30T17:30:00Z",
+   "stop": 66.41590626865668,
+   "stop_order_id": "57f5c3da-f271-445c-826c-88862dd5e32a",
+   "z": -3.24
+  },
+  {
+   "sym": "CMCSA",
+   "qty": 154,
+   "entry": 25.45,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-11-30T15:30:40Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-11-30T17:30:00Z",
+   "stop": 25.14643481307265,
+   "stop_order_id": "9a034c26-8360-47c2-a1a0-50f0b9ed4db7",
+   "z": -3.2
+  }
+ ],
  "closed": [],
  "halted": false,
  "summary_written": false
