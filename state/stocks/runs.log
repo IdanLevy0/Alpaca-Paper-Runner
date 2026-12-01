@@ -1277,3 +1277,4 @@
 2026-12-01T17:15:25Z PAPER reversal_z3_h24: 4 open, watching
 2026-12-01T17:20:26Z PAPER reversal_z3_h24: 4 open, watching
 2026-12-01T17:25:18Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T17:30:29Z PAPER ERROR HTTPError: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders
