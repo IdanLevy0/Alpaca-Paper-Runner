@@ -403,7 +403,8 @@
   ]
  },
  "done_slots": [
-  11
+  11,
+  23
  ],
  "positions": [
   {
@@ -444,6 +445,19 @@
    "stop": 1045.1505237458025,
    "stop_order_id": "6189546a-cb54-476b-b010-0b47803025f8",
    "z": -3.01
+  },
+  {
+   "sym": "LMT",
+   "qty": 6,
+   "entry": 596.12,
+   "entry_slot": 24,
+   "exit_slot": 48,
+   "entry_time": "2026-12-01T16:30:39Z",
+   "decision_time": "11:30",
+   "exit_at": "2026-12-01T18:30:00Z",
+   "stop": 588.058234980195,
+   "stop_order_id": "e4cefa18-3da8-4d95-ade6-ab88474d8e76",
+   "z": -3.34
   }
  ],
  "closed": [],
