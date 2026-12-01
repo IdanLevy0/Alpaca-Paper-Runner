@@ -404,48 +404,10 @@
  },
  "done_slots": [
   11,
-  23
+  23,
+  35
  ],
  "positions": [
-  {
-   "sym": "MDT",
-   "qty": 42,
-   "entry": 93.327381,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-01T15:30:28Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-01T17:30:00Z",
-   "stop": 92.20662534188597,
-   "stop_order_id": "11ac428e-2d49-4f05-b628-d9e306e1d81e",
-   "z": -3.07
-  },
-  {
-   "sym": "T",
-   "qty": 173,
-   "entry": 22.71,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-01T15:30:28Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-01T17:30:00Z",
-   "stop": 22.478090449014342,
-   "stop_order_id": "61999b16-2fee-4611-a1c6-bbe913a15b63",
-   "z": -3.02
-  },
-  {
-   "sym": "MCK",
-   "qty": 3,
-   "entry": 1058.22,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-01T15:30:28Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-01T17:30:00Z",
-   "stop": 1045.1505237458025,
-   "stop_order_id": "6189546a-cb54-476b-b010-0b47803025f8",
-   "z": -3.01
-  },
   {
    "sym": "LMT",
    "qty": 6,
@@ -460,8 +422,23 @@
    "z": -3.34
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "sym": "MDT",
+   "ret": 0.0012067091007299524,
+   "pnl": 4.729997999999796
+  },
+  {
+   "sym": "T",
+   "ret": -0.0013210039630119352,
+   "pnl": -5.190000000000197
+  },
+  {
+   "sym": "MCK",
+   "ret": -0.0032129424883295954,
+   "pnl": -10.200000000000273
+  }
+ ],
  "halted": false,
- "summary_written": false,
- "_closed_this_pass": []
+ "summary_written": false
 }
