@@ -405,23 +405,10 @@
  "done_slots": [
   11,
   23,
-  35
+  35,
+  47
  ],
- "positions": [
-  {
-   "sym": "LMT",
-   "qty": 6,
-   "entry": 596.12,
-   "entry_slot": 24,
-   "exit_slot": 48,
-   "entry_time": "2026-12-01T16:30:39Z",
-   "decision_time": "11:30",
-   "exit_at": "2026-12-01T18:30:00Z",
-   "stop": 588.058234980195,
-   "stop_order_id": "e4cefa18-3da8-4d95-ade6-ab88474d8e76",
-   "z": -3.34
-  }
- ],
+ "positions": [],
  "closed": [
   {
    "sym": "MDT",
@@ -437,6 +424,11 @@
    "sym": "MCK",
    "ret": -0.0032129424883295954,
    "pnl": -10.200000000000273
+  },
+  {
+   "sym": "LMT",
+   "ret": 0.008756626182647942,
+   "pnl": 31.320000000000164
   }
  ],
  "halted": false,
