@@ -402,8 +402,37 @@
    0.0048969501876424395
   ]
  },
- "done_slots": [],
- "positions": [],
+ "done_slots": [
+  11
+ ],
+ "positions": [
+  {
+   "sym": "F",
+   "qty": 329,
+   "entry": 11.96,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-02T15:30:34Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-02T17:30:00Z",
+   "stop": 11.806096344867274,
+   "stop_order_id": "502795e0-a438-4fe7-9659-f05b0ec0bd7d",
+   "z": -4.55
+  },
+  {
+   "sym": "GOOG",
+   "qty": 13,
+   "entry": 288.456154,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-02T15:30:34Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-02T17:30:00Z",
+   "stop": 283.41618100805846,
+   "stop_order_id": "b77b91ba-1926-4234-ab5e-50aac80c82f5",
+   "z": -3.02
+  }
+ ],
  "closed": [],
  "halted": false,
  "summary_written": false
