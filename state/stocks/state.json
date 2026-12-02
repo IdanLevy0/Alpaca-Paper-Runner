@@ -407,19 +407,6 @@
  ],
  "positions": [
   {
-   "sym": "F",
-   "qty": 329,
-   "entry": 11.96,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-02T15:30:34Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-02T17:30:00Z",
-   "stop": 11.806096344867274,
-   "stop_order_id": "502795e0-a438-4fe7-9659-f05b0ec0bd7d",
-   "z": -4.55
-  },
-  {
    "sym": "GOOG",
    "qty": 13,
    "entry": 288.456154,
@@ -433,7 +420,13 @@
    "z": -3.02
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "sym": "F",
+   "ret": -0.012541806020066937,
+   "pnl": -49.350000000000115
+  }
+ ],
  "halted": false,
  "summary_written": false
 }
