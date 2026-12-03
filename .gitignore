@@ -7,3 +7,4 @@ backtest/bars_4h_*.json
 status/
 stocks/cache/
 daily/cache/
+stocks/cache_spy/

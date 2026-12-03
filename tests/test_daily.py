@@ -173,3 +173,23 @@ def test_dual_momentum_and_overnight_basics():
     assert w[p.index["IEF"]] == 1.0
     w = MomentumStocks(5, 252).weights(History(p, t))
     assert w.sum() == pytest.approx(1.0) and not any(w[:5])
+
+
+def test_spy_momentum_no_look_ahead_and_known_day():
+    from stocks.spy_momentum import day_returns
+    rng = np.random.default_rng(0)
+    D = 40
+    px = 100 * np.exp(np.cumsum(rng.normal(0, 0.001, size=(D, 78)), axis=1))
+    X = np.zeros((D, 78, 6))
+    X[..., 0] = np.concatenate([px[:, :1], px[:, :-1]], axis=1)
+    X[..., 1] = X[..., 2] = X[..., 3] = px
+    X[..., 4], X[..., 5] = 1.0, px
+    dates = np.array([f"2017-01-{k:02d}" for k in range(1, D + 1)])
+    base = day_returns(dates, X, 30, "band", 0.0)
+    X2 = X.copy()
+    X2[30:] *= 1.3                                     # future days changed: earlier days identical
+    assert np.allclose(day_returns(dates, X2, 30, "band", 0.0)[:30], base[:30])
+    X3 = X.copy()                                      # day 35: steady climb all day -> long, positive day
+    X3[35, :, :4] = X3[35, 0, 0] * np.linspace(1, 1.03, 78)[:, None]
+    X3[35, :, 0] = np.concatenate([[X3[35, 0, 3]], X3[35, :-1, 3]])
+    assert day_returns(dates, X3, 30, "band", 0.0)[35] > 0
