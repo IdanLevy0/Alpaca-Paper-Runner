@@ -406,3 +406,1035 @@
 2026-11-16T18:20:21Z PAPER reversal_z3_h24: 0 open, watching
 2026-11-16T18:25:20Z PAPER reversal_z3_h24: 0 open, watching
 2026-11-16T18:30:32Z PAPER reversal_z3_h24: 13:30 decision: no stock past the trigger (closest: JPM z=-1.72, needs <= -3)
+2026-11-16T18:35:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T18:40:19Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T18:45:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T18:50:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T18:55:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:03:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:05:43Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:10:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:15:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:20:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:25:16Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:30:33Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: GILD z=-1.25, needs <= -3)
+2026-11-16T19:35:17Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:40:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:45:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:50:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T19:55:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:00:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:05:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:10:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:15:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:20:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:25:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:30:44Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:35:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:40:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:45:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:50:18Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-16T20:55:17Z PAPER reversal_z3_h24: day summary: 5 trades, P&L -7.32 USD
+2026-11-16T21:00:39Z PAPER reversal_z3_h24: market closed
+2026-11-16T21:05:19Z PAPER reversal_z3_h24: market closed
+2026-11-17T14:30:34Z PAPER reversal_z3_h24: new day: features for 100/100 stocks
+2026-11-17T14:35:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T14:40:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T14:45:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T14:50:18Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T14:55:18Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T15:00:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T15:05:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T15:10:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T15:15:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T15:20:18Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T15:25:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T15:30:28Z PAPER reversal_z3_h24: ENTRY CRM x20 @ 197.18 (z -6.45), stop 194.00, exit by 12:30; ENTRY ADBE x16 @ 237.13 (z -3.43), stop 233.49, exit by 12:30; ENTRY NKE x101 @ 39.17 (z -3.3), stop 38.66, exit by 12:30; ENTRY IBM x16 @ 235.75 (z -3.3), stop 232.95, exit by 12:30
+2026-11-17T15:35:34Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-17T15:40:21Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-17T15:45:29Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-17T15:50:35Z PAPER reversal_z3_h24: EXIT IBM stop @ 232.82 (-1.24%)
+2026-11-17T15:55:16Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-17T16:00:46Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-17T16:05:37Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-17T16:10:31Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-17T16:15:27Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-17T16:20:20Z PAPER reversal_z3_h24: EXIT NKE stop @ 38.65 (-1.32%)
+2026-11-17T16:25:35Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T16:30:25Z PAPER reversal_z3_h24: ENTRY DIS x33 @ 119.50 (z -4.16), stop 118.45, exit by 13:30; ENTRY NKE x103 @ 38.28 (z -3.77), stop 37.78, exit by 13:30
+2026-11-17T16:35:27Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-17T16:40:21Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-17T16:45:35Z PAPER reversal_z3_h24: EXIT CRM stop @ 193.90 (-1.66%)
+2026-11-17T16:50:32Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-17T16:55:20Z PAPER reversal_z3_h24: EXIT NKE stop @ 37.78 (-1.31%)
+2026-11-17T17:00:33Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T17:05:27Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T17:10:22Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T17:15:22Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T17:20:19Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T17:25:18Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T17:30:25Z PAPER reversal_z3_h24: EXIT ADBE time @ 236.83 (-0.13%); ENTRY NKE x106 @ 37.46 (z -3.28), stop 36.97, exit by 14:30
+2026-11-17T17:35:27Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T17:40:26Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T17:45:34Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T17:50:32Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T17:55:27Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T18:00:43Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T18:05:33Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T18:10:42Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T18:15:30Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T18:20:36Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T18:25:36Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-17T18:30:26Z PAPER reversal_z3_h24: EXIT DIS time @ 118.88 (-0.52%); 13:30 decision: no stock past the trigger (closest: DIS z=-2.56, needs <= -3)
+2026-11-17T18:35:20Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-17T18:40:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-17T18:45:26Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-17T18:50:36Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-17T18:55:33Z PAPER reversal_z3_h24: EXIT NKE stop @ 36.96 (-1.33%)
+2026-11-17T19:00:43Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T19:05:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T19:10:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T19:15:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T19:20:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T19:25:18Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T19:30:25Z PAPER reversal_z3_h24: ENTRY NKE x109 @ 36.26 (z -4.48), stop 35.79, exit by 15:55
+2026-11-17T19:35:17Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-17T19:40:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-17T19:45:28Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-17T19:50:35Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-17T19:55:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-17T20:00:38Z PAPER reversal_z3_h24: EXIT NKE stop @ 35.78 (-1.32%)
+2026-11-17T20:05:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T20:10:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T20:15:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T20:20:18Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T20:25:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T20:30:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T20:35:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T20:40:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T20:45:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T20:50:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-17T20:55:25Z PAPER reversal_z3_h24: day summary: 8 trades, P&L -346.96 USD
+2026-11-17T21:00:41Z PAPER reversal_z3_h24: market closed
+2026-11-17T21:05:21Z PAPER reversal_z3_h24: market closed
+2026-11-18T14:30:24Z PAPER reversal_z3_h24: new day: features for 100/100 stocks
+2026-11-18T14:35:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T14:40:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T14:45:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T14:50:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T14:55:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T15:00:43Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T15:05:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T15:10:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T15:15:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T15:20:19Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T15:25:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T15:30:41Z PAPER reversal_z3_h24: ENTRY UNH x10 @ 371.21 (z -6.62), stop 366.54, exit by 12:30; ENTRY CVX x18 @ 208.50 (z -4.29), stop 206.59, exit by 12:30; ENTRY OXY x72 @ 54.64 (z -4.19), stop 53.99, exit by 12:30; ENTRY CAT x7 @ 558.25 (z -3.12), stop 547.27, exit by 12:30
+2026-11-18T15:35:29Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-18T15:40:29Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-18T15:45:37Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-18T15:50:27Z PAPER reversal_z3_h24: EXIT UNH stop @ 366.33 (-1.31%)
+2026-11-18T15:55:34Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-18T16:00:37Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-18T16:05:22Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-18T16:10:35Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-18T16:15:24Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-18T16:20:26Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-18T16:25:25Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-18T16:30:27Z PAPER reversal_z3_h24: ENTRY UNH x10 @ 362.58 (z -3.4), stop 358.02, exit by 13:30
+2026-11-18T16:35:20Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-18T16:40:23Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-18T16:45:27Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-18T16:50:29Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-18T16:55:21Z PAPER reversal_z3_h24: EXIT CVX stop @ 206.53 (-0.95%)
+2026-11-18T17:00:40Z PAPER reversal_z3_h24: 3 open, watching
+2026-11-18T17:05:17Z PAPER reversal_z3_h24: EXIT OXY stop @ 53.98 (-1.21%); EXIT UNH stop @ 357.98 (-1.27%)
+2026-11-18T17:10:36Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T17:15:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T17:20:32Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T17:25:26Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T17:30:43Z PAPER reversal_z3_h24: EXIT CAT time @ 562.80 (+0.82%); ENTRY UNH x11 @ 355.21 (z -3.48), stop 350.74, exit by 14:30
+2026-11-18T17:35:32Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T17:40:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T17:45:20Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T17:50:36Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T17:55:18Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:00:30Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:05:32Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:10:21Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:15:38Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:20:29Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:25:31Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:30:39Z PAPER reversal_z3_h24: 13:30 decision: no stock past the trigger (closest: GM z=-1.07, needs <= -3)
+2026-11-18T18:35:19Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:40:31Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:45:29Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:50:19Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T18:55:17Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T19:00:41Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T19:05:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T19:10:19Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T19:15:35Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T19:20:30Z PAPER reversal_z3_h24: EXIT UNH stop @ 350.68 (-1.27%)
+2026-11-18T19:25:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-18T19:30:28Z PAPER reversal_z3_h24: ENTRY UNH x11 @ 346.66 (z -4.19), stop 342.30, exit by 15:55
+2026-11-18T19:35:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T19:40:30Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T19:45:29Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T19:50:22Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T19:55:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:00:40Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:05:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:10:18Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:15:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:20:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:25:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:30:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:35:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:40:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:45:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:47:02Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:50:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-18T20:55:25Z PAPER ERROR HTTPError: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders
+2026-11-18T21:00:45Z PAPER reversal_z3_h24: WARNING market closed with 1 open position(s) in state
+2026-11-18T21:05:29Z PAPER reversal_z3_h24: WARNING market closed with 1 open position(s) in state
+2026-11-19T14:30:27Z PAPER reversal_z3_h24: WARNING 1 position(s) left from 2026-11-18; dropping from state; new day: features for 100/100 stocks
+2026-11-19T14:35:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T14:40:18Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T14:45:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T14:50:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T14:55:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T15:00:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T15:05:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T15:10:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T15:15:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T15:20:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T15:25:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T15:30:28Z PAPER reversal_z3_h24: ENTRY UNH x11 @ 336.17 (z -6.17), stop 330.66, exit by 12:30; ENTRY PM x21 @ 185.24 (z -4.32), stop 183.07, exit by 12:30; ENTRY MO x52 @ 73.75 (z -4.25), stop 73.04, exit by 12:30; ENTRY ACN x17 @ 219.88 (z -3.86), stop 215.66, exit by 12:30; ENTRY KR x58 @ 67.16 (z -3.39), stop 66.34, exit by 12:30
+2026-11-19T15:35:37Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-19T15:40:18Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-19T15:45:22Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-19T15:50:35Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-19T15:55:32Z PAPER reversal_z3_h24: EXIT UNH stop @ 330.57 (-1.67%)
+2026-11-19T16:00:34Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T16:05:23Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T16:10:39Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T16:15:20Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T16:20:22Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T16:25:37Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T16:30:24Z PAPER reversal_z3_h24: 11:30 decision: no stock past the trigger (closest: V z=-1.98, needs <= -3)
+2026-11-19T16:35:23Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T16:40:18Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T16:45:35Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T16:50:34Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T16:55:17Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T17:00:26Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T17:05:17Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T17:10:21Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T17:15:30Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T17:20:34Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T17:25:26Z PAPER reversal_z3_h24: 4 open, watching
+2026-11-19T17:30:35Z PAPER reversal_z3_h24: EXIT PM time @ 184.99 (-0.13%); EXIT MO time @ 73.71 (-0.05%); EXIT ACN time @ 218.83 (-0.48%); EXIT KR time @ 66.75 (-0.61%); 12:30 decision: no stock past the trigger (closest: DD z=-1.81, needs <= -3)
+2026-11-19T17:35:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T17:40:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T17:45:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T17:50:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T17:55:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:00:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:05:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:10:42Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:15:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:20:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:25:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:30:25Z PAPER reversal_z3_h24: 13:30 decision: no stock past the trigger (closest: GOOG z=-2.38, needs <= -3)
+2026-11-19T18:35:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:40:19Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:45:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:50:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T18:55:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:00:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:02:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:05:19Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:10:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:15:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:20:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:25:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:30:24Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: HD z=-1.07, needs <= -3)
+2026-11-19T19:35:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:40:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:45:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:50:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T19:55:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:00:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:05:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:10:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:15:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:20:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:25:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:30:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:35:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:40:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:45:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:50:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-19T20:55:27Z PAPER reversal_z3_h24: day summary: 5 trades, P&L -110.55 USD
+2026-11-19T21:00:29Z PAPER reversal_z3_h24: market closed
+2026-11-19T21:05:19Z PAPER reversal_z3_h24: market closed
+2026-11-20T14:30:32Z PAPER reversal_z3_h24: new day: features for 100/100 stocks
+2026-11-20T14:35:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T14:40:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T14:45:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T14:50:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T14:55:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T15:00:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T15:05:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T15:10:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T15:15:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T15:20:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T15:25:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T15:30:25Z PAPER reversal_z3_h24: ENTRY AVGO x12 @ 320.79 (z -5.65), stop 313.56, exit by 12:30
+2026-11-20T15:35:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-20T15:40:30Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-20T15:45:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-20T15:50:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-20T15:55:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-20T16:00:32Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-20T16:05:19Z PAPER reversal_z3_h24: EXIT AVGO stop @ 313.41 (-2.30%)
+2026-11-20T16:10:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T16:15:38Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T16:20:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T16:25:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T16:30:27Z PAPER reversal_z3_h24: 11:30 decision: no stock past the trigger (closest: NFLX z=-2.65, needs <= -3)
+2026-11-20T16:35:19Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T16:40:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T16:45:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T16:50:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T16:55:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:00:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:05:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:10:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:15:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:17:44Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:20:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:25:19Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:30:34Z PAPER reversal_z3_h24: 12:30 decision: no stock past the trigger (closest: AVGO z=-1.89, needs <= -3)
+2026-11-20T17:40:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:45:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:50:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T17:55:18Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:00:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:05:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:10:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:15:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:20:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:25:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:30:40Z PAPER reversal_z3_h24: 13:30 decision: no stock past the trigger (closest: IBM z=-2.05, needs <= -3)
+2026-11-20T18:35:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:40:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:45:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:50:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T18:55:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:00:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:05:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:10:38Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:15:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:20:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:25:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:30:29Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: T z=-1.79, needs <= -3)
+2026-11-20T19:35:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:40:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:45:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:50:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T19:55:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:00:43Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:05:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:10:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:15:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:20:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:25:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:30:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:35:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:40:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:45:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:50:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-20T20:55:31Z PAPER reversal_z3_h24: day summary: 1 trades, P&L -88.56 USD
+2026-11-20T21:00:35Z PAPER reversal_z3_h24: market closed
+2026-11-20T21:05:19Z PAPER reversal_z3_h24: market closed
+2026-11-23T14:30:35Z PAPER reversal_z3_h24: new day: features for 100/100 stocks
+2026-11-23T14:35:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T14:40:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T14:45:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T14:50:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T14:55:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T15:00:43Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T15:05:49Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T15:10:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T15:15:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T15:20:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T15:25:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T15:30:27Z PAPER reversal_z3_h24: ENTRY LYB x71 @ 54.86 (z -3.69), stop 53.94, exit by 12:30
+2026-11-23T15:35:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T15:40:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T15:45:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T15:50:31Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T15:55:20Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:00:35Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:05:28Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:10:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:15:38Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:20:42Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:25:20Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:30:35Z PAPER reversal_z3_h24: 11:30 decision: no stock past the trigger (closest: AAPL z=-1.44, needs <= -3)
+2026-11-23T16:35:28Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:40:30Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:45:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:50:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T16:55:28Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T17:00:39Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T17:05:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T17:10:22Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T17:15:29Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T17:20:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T17:25:32Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-23T17:30:31Z PAPER reversal_z3_h24: EXIT LYB time @ 54.49 (-0.67%); 12:30 decision: no stock past the trigger (closest: LLY z=-1.53, needs <= -3)
+2026-11-23T17:35:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T17:40:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T17:45:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T17:50:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T17:55:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:00:45Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:05:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:10:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:15:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:20:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:25:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:30:38Z PAPER reversal_z3_h24: 13:30 decision: no stock past the trigger (closest: GE z=-0.65, needs <= -3)
+2026-11-23T18:35:38Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:40:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:45:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:50:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T18:55:19Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:00:44Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:05:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:10:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:15:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:20:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:25:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:30:31Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: COP z=-0.84, needs <= -3)
+2026-11-23T19:35:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:40:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:45:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:50:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T19:55:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:00:42Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:05:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:10:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:15:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:20:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:25:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:30:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:35:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:40:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:45:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:50:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-23T20:55:23Z PAPER reversal_z3_h24: day summary: 1 trades, P&L -26.05 USD
+2026-11-23T21:00:44Z PAPER reversal_z3_h24: market closed
+2026-11-23T21:05:35Z PAPER reversal_z3_h24: market closed
+2026-11-24T14:30:25Z PAPER reversal_z3_h24: new day: features for 100/100 stocks
+2026-11-24T14:35:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T14:40:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T14:45:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T14:50:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T14:55:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T15:00:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T15:05:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T15:10:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T15:15:52Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T15:20:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T15:25:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T15:30:40Z PAPER reversal_z3_h24: ENTRY TXN x14 @ 264.88 (z -4.63), stop 259.52, exit by 12:30
+2026-11-24T15:35:21Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T15:40:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T15:45:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T15:50:37Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T15:55:22Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:00:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:05:37Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:10:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:15:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:18:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:20:26Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:25:32Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:30:27Z PAPER reversal_z3_h24: 11:30 decision: no stock past the trigger (closest: INTC z=-1.75, needs <= -3)
+2026-11-24T16:35:29Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:40:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:45:29Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:50:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T16:55:20Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T17:00:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T17:05:30Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T17:10:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T17:15:21Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T17:20:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T17:25:31Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T17:30:33Z PAPER reversal_z3_h24: EXIT TXN time @ 265.18 (+0.11%); 12:30 decision: no stock past the trigger (closest: EBAY z=-1.94, needs <= -3)
+2026-11-24T17:35:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T17:40:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T17:45:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T17:50:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T17:55:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T18:00:45Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T18:05:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T18:10:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T18:15:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T18:20:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T18:25:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T18:30:40Z PAPER reversal_z3_h24: ENTRY MDT x40 @ 96.34 (z -3.01), stop 95.20, exit by 15:30
+2026-11-24T18:35:21Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T18:40:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T18:45:38Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T18:50:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T18:55:34Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:00:41Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:05:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:10:38Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:15:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:20:36Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:25:36Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:30:32Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: NKE z=-0.72, needs <= -3)
+2026-11-24T19:35:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:40:26Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:45:30Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:50:29Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T19:55:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T20:02:07Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T20:05:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T20:10:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T20:15:38Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T20:20:38Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T20:25:20Z PAPER reversal_z3_h24: 1 open, watching
+2026-11-24T20:30:40Z PAPER reversal_z3_h24: EXIT MDT time @ 96.54 (+0.21%)
+2026-11-24T20:35:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T20:40:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T20:45:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T20:50:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-24T20:55:27Z PAPER reversal_z3_h24: day summary: 2 trades, P&L 12.17 USD
+2026-11-24T21:00:41Z PAPER reversal_z3_h24: market closed
+2026-11-24T21:05:22Z PAPER reversal_z3_h24: market closed
+2026-11-25T14:30:30Z PAPER reversal_z3_h24: new day: features for 100/100 stocks
+2026-11-25T14:35:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T14:40:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T14:45:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T14:50:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T14:55:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T15:00:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T15:05:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T15:10:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T15:15:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T15:20:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T15:25:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T15:30:36Z PAPER reversal_z3_h24: ENTRY BIIB x15 @ 258.45 (z -4.65), stop 253.81, exit by 12:30; ENTRY AAPL x11 @ 346.83 (z -3.3), stop 342.84, exit by 12:30
+2026-11-25T15:35:22Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T15:40:24Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T15:45:28Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T16:00:33Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T16:05:36Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T16:10:24Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T16:15:21Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T16:25:30Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T16:30:39Z PAPER reversal_z3_h24: 11:30 decision: no stock past the trigger (closest: CVX z=-1.89, needs <= -3)
+2026-11-25T16:35:33Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T16:40:37Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T16:45:26Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T16:50:35Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T16:55:23Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T17:00:31Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T17:05:26Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T17:10:23Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T17:15:31Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T17:20:35Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T17:25:34Z PAPER reversal_z3_h24: 2 open, watching
+2026-11-25T17:30:28Z PAPER reversal_z3_h24: EXIT BIIB time @ 260.23 (+0.69%); EXIT AAPL time @ 351.22 (+1.27%); 12:30 decision: no stock past the trigger (closest: EBAY z=-0.85, needs <= -3)
+2026-11-25T17:35:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T17:40:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T17:45:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T17:50:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T17:55:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:00:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:05:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:10:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:15:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:20:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:25:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:30:38Z PAPER reversal_z3_h24: 13:30 decision: no stock past the trigger (closest: KR z=-1.20, needs <= -3)
+2026-11-25T18:35:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:40:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:45:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:50:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T18:55:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:00:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:05:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:10:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:15:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:20:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:25:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:30:29Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: MCD z=-1.32, needs <= -3)
+2026-11-25T19:34:58Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:35:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:40:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:45:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:50:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T19:55:19Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:00:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:05:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:10:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:15:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:20:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:25:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:30:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:35:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:40:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:45:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:50:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-25T20:55:17Z PAPER reversal_z3_h24: day summary: 2 trades, P&L 75.05 USD
+2026-11-25T21:00:42Z PAPER reversal_z3_h24: market closed
+2026-11-25T21:05:31Z PAPER reversal_z3_h24: market closed
+2026-11-26T14:30:37Z PAPER reversal_z3_h24: market closed
+2026-11-26T14:35:23Z PAPER reversal_z3_h24: market closed
+2026-11-26T14:40:29Z PAPER reversal_z3_h24: market closed
+2026-11-26T14:45:33Z PAPER reversal_z3_h24: market closed
+2026-11-26T14:50:24Z PAPER reversal_z3_h24: market closed
+2026-11-26T14:55:23Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:00:27Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:05:23Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:10:30Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:15:35Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:20:36Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:25:37Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:30:29Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:35:19Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:40:34Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:45:21Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:50:34Z PAPER reversal_z3_h24: market closed
+2026-11-26T15:55:23Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:00:35Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:05:21Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:10:35Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:15:28Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:20:30Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:25:22Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:30:33Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:35:24Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:40:27Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:45:31Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:50:21Z PAPER reversal_z3_h24: market closed
+2026-11-26T16:55:21Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:00:40Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:05:25Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:10:21Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:15:29Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:20:39Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:25:30Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:30:28Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:35:22Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:40:30Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:45:30Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:50:27Z PAPER reversal_z3_h24: market closed
+2026-11-26T17:55:20Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:00:29Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:05:31Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:10:26Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:15:33Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:20:27Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:25:27Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:30:31Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:35:26Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:40:31Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:45:31Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:50:32Z PAPER reversal_z3_h24: market closed
+2026-11-26T18:55:22Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:00:39Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:05:25Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:10:26Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:15:33Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:20:24Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:25:29Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:30:26Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:35:19Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:40:28Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:45:31Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:50:25Z PAPER reversal_z3_h24: market closed
+2026-11-26T19:55:25Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:00:38Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:05:20Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:10:30Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:15:26Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:20:29Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:20:49Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:25:30Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:30:29Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:35:20Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:40:28Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:45:28Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:50:36Z PAPER reversal_z3_h24: market closed
+2026-11-26T20:55:26Z PAPER reversal_z3_h24: market closed
+2026-11-26T21:00:37Z PAPER reversal_z3_h24: market closed
+2026-11-26T21:05:23Z PAPER reversal_z3_h24: market closed
+2026-11-27T14:30:26Z PAPER reversal_z3_h24: new day: features for 100/100 stocks; early-close day: not trading (the backtest skips these days)
+2026-11-27T14:35:21Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T14:40:27Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T14:45:32Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T14:50:22Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T14:55:21Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:00:31Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:05:27Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:10:29Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:15:20Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:20:29Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:25:22Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:30:27Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:35:19Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:40:32Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:45:27Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:50:34Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T15:55:32Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:00:33Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:05:30Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:10:32Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:15:23Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:20:30Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:25:28Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:30:27Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:35:25Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:40:34Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:45:28Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:50:24Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T16:55:32Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:00:36Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:05:31Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:10:22Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:15:22Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:20:22Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:25:21Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:30:26Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:35:26Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:40:33Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:45:26Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:50:23Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T17:55:19Z PAPER reversal_z3_h24: early-close day: not trading (the backtest skips these days)
+2026-11-27T18:00:31Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:05:27Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:10:32Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:15:26Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:20:29Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:25:21Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:30:32Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:35:19Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:40:32Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:45:23Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:50:32Z PAPER reversal_z3_h24: market closed
+2026-11-27T18:55:26Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:00:33Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:05:21Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:10:25Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:15:25Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:20:21Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:25:19Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:30:34Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:35:24Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:40:25Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:45:23Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:50:33Z PAPER reversal_z3_h24: market closed
+2026-11-27T19:55:25Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:00:38Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:05:29Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:10:23Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:15:28Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:20:38Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:25:19Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:30:23Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:35:30Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:40:30Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:45:27Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:50:30Z PAPER reversal_z3_h24: market closed
+2026-11-27T20:55:30Z PAPER reversal_z3_h24: market closed
+2026-11-27T21:00:29Z PAPER reversal_z3_h24: market closed
+2026-11-27T21:04:10Z PAPER reversal_z3_h24: market closed
+2026-11-27T21:05:21Z PAPER reversal_z3_h24: market closed
+2026-11-30T14:30:38Z PAPER reversal_z3_h24: new day: features for 100/100 stocks
+2026-11-30T14:35:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T14:40:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T14:45:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T14:50:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T14:55:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T15:00:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T15:05:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T15:10:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T15:15:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T15:20:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T15:25:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T15:30:40Z PAPER reversal_z3_h24: ENTRY WMT x30 @ 129.21 (z -4.97), stop 127.85, exit by 12:30; ENTRY EBAY x35 @ 109.24 (z -4.48), stop 107.48, exit by 12:30; ENTRY VZ x84 @ 46.57 (z -3.35), stop 46.12, exit by 12:30; ENTRY KR x58 @ 67.33 (z -3.24), stop 66.42, exit by 12:30; ENTRY CMCSA x154 @ 25.45 (z -3.2), stop 25.15, exit by 12:30
+2026-11-30T15:35:34Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T15:40:27Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T15:42:57Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T15:45:26Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T15:50:23Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T15:55:21Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:00:38Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:05:22Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:10:26Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:15:35Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:20:31Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:25:24Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:30:38Z PAPER reversal_z3_h24: decision skipped: all slots full
+2026-11-30T16:35:21Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:40:30Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:45:32Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:50:27Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T16:55:23Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T17:00:47Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T17:05:21Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T17:10:22Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T17:15:25Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T17:20:21Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T17:25:17Z PAPER reversal_z3_h24: 5 open, watching
+2026-11-30T17:30:25Z PAPER ERROR HTTPError: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders
+2026-11-30T17:35:23Z PAPER reversal_z3_h24: EXIT CMCSA time @ 25.51 (+0.24%); 12:30 decision: no stock past the trigger (closest: MO z=-1.13, needs <= -3)
+2026-11-30T17:40:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T17:45:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T17:50:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T17:55:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:00:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:05:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:10:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:15:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:20:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:25:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:30:38Z PAPER reversal_z3_h24: 13:30 decision: no stock past the trigger (closest: KMI z=-0.46, needs <= -3)
+2026-11-30T18:35:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:40:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:45:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:50:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T18:55:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:00:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:05:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:10:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:15:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:20:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:25:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:30:29Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: IBM z=-1.25, needs <= -3)
+2026-11-30T19:35:17Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:40:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:45:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:50:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T19:55:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:00:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:05:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:10:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:15:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:20:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:25:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:30:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:35:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:40:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:45:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:50:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-11-30T20:55:21Z PAPER reversal_z3_h24: day summary: 5 trades, P&L -4.54 USD
+2026-11-30T21:00:28Z PAPER reversal_z3_h24: market closed
+2026-11-30T21:05:20Z PAPER reversal_z3_h24: market closed
+2026-12-01T14:30:39Z PAPER reversal_z3_h24: new day: features for 100/100 stocks
+2026-12-01T14:35:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T14:40:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T14:45:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T14:50:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T14:55:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T15:00:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T15:05:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T15:10:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T15:15:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T15:20:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T15:25:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T15:30:28Z PAPER reversal_z3_h24: ENTRY MDT x42 @ 93.33 (z -3.07), stop 92.21, exit by 12:30; ENTRY T x173 @ 22.71 (z -3.02), stop 22.48, exit by 12:30; ENTRY MCK x3 @ 1058.22 (z -3.01), stop 1045.15, exit by 12:30
+2026-12-01T15:35:21Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T15:40:26Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T15:45:35Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T15:50:22Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T15:55:27Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T16:00:32Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T16:05:21Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T16:10:37Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T16:15:22Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T16:20:30Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T16:25:25Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-01T16:30:39Z PAPER reversal_z3_h24: ENTRY LMT x6 @ 596.12 (z -3.34), stop 588.06, exit by 13:30
+2026-12-01T16:35:20Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T16:40:24Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T16:45:25Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T16:50:27Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T16:55:28Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T17:00:31Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T17:05:30Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T17:10:31Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T17:15:25Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T17:20:26Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T17:25:18Z PAPER reversal_z3_h24: 4 open, watching
+2026-12-01T17:30:29Z PAPER ERROR HTTPError: 403 Client Error: Forbidden for url: https://paper-api.alpaca.markets/v2/orders
+2026-12-01T17:35:29Z PAPER reversal_z3_h24: EXIT MDT time @ 93.44 (+0.12%); EXIT T time @ 22.68 (-0.13%); EXIT MCK time @ 1054.82 (-0.32%); 12:30 decision: no stock past the trigger (closest: PG z=-1.27, needs <= -3)
+2026-12-01T17:40:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-01T17:45:28Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-01T17:50:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-01T17:55:31Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-01T18:00:37Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-01T18:05:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-01T18:10:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-01T18:15:38Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-01T18:20:22Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-01T18:25:34Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-01T18:30:27Z PAPER reversal_z3_h24: EXIT LMT time @ 601.34 (+0.88%); 13:30 decision: no stock past the trigger (closest: KO z=-0.97, needs <= -3)
+2026-12-01T18:35:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T18:40:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T18:45:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T18:50:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T18:55:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:00:39Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:05:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:10:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:15:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:20:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:25:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:30:31Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: ABBV z=-1.63, needs <= -3)
+2026-12-01T19:35:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:40:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:45:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:50:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T19:55:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:00:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:05:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:10:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:15:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:20:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:25:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:30:41Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:35:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:40:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:45:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:50:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-01T20:55:31Z PAPER reversal_z3_h24: day summary: 4 trades, P&L 20.66 USD
+2026-12-01T21:00:36Z PAPER reversal_z3_h24: market closed
+2026-12-01T21:05:31Z PAPER reversal_z3_h24: market closed
+2026-12-02T14:30:41Z PAPER reversal_z3_h24: new day: features for 100/100 stocks
+2026-12-02T14:35:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T14:40:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T14:45:30Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T14:50:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T14:55:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T15:00:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T15:05:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T15:10:40Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T15:15:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T15:20:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T15:25:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T15:30:34Z PAPER reversal_z3_h24: ENTRY F x329 @ 11.96 (z -4.55), stop 11.81, exit by 12:30; ENTRY GOOG x13 @ 288.46 (z -3.02), stop 283.42, exit by 12:30
+2026-12-02T15:35:28Z PAPER reversal_z3_h24: 2 open, watching
+2026-12-02T15:40:35Z PAPER reversal_z3_h24: 2 open, watching
+2026-12-02T15:45:34Z PAPER reversal_z3_h24: 2 open, watching
+2026-12-02T15:50:28Z PAPER reversal_z3_h24: 2 open, watching
+2026-12-02T15:55:23Z PAPER reversal_z3_h24: 2 open, watching
+2026-12-02T16:00:38Z PAPER reversal_z3_h24: 2 open, watching
+2026-12-02T16:05:32Z PAPER reversal_z3_h24: 2 open, watching
+2026-12-02T16:10:23Z PAPER reversal_z3_h24: 2 open, watching
+2026-12-02T16:15:25Z PAPER reversal_z3_h24: EXIT F stop @ 11.81 (-1.25%)
+2026-12-02T16:20:29Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T16:25:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T16:30:34Z PAPER reversal_z3_h24: 11:30 decision: no stock past the trigger (closest: DD z=-1.89, needs <= -3)
+2026-12-02T16:35:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T16:40:30Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T16:45:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T16:50:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T16:55:34Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T17:00:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T17:05:26Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T17:10:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T17:15:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T17:20:37Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T17:25:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-02T17:30:34Z PAPER reversal_z3_h24: EXIT GOOG time @ 289.91 (+0.50%); 12:30 decision: no stock past the trigger (closest: F z=-2.57, needs <= -3)
+2026-12-02T17:35:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T17:40:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T17:45:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T17:50:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T17:55:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:00:46Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:05:19Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:10:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:15:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:20:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:25:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:30:42Z PAPER reversal_z3_h24: 13:30 decision: no stock past the trigger (closest: MRK z=-1.53, needs <= -3)
+2026-12-02T18:35:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:40:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:45:31Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:50:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T18:55:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:00:43Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:05:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:10:34Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:15:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:20:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:25:19Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:30:28Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: GM z=-2.62, needs <= -3)
+2026-12-02T19:35:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:40:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:45:42Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:50:38Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T19:55:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:00:32Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:05:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:10:23Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:15:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:20:25Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:25:20Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:30:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:35:29Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:40:22Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:45:28Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:50:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-02T20:55:33Z PAPER reversal_z3_h24: day summary: 2 trades, P&L -30.45 USD
+2026-12-02T21:00:35Z PAPER reversal_z3_h24: market closed
+2026-12-02T21:05:19Z PAPER reversal_z3_h24: market closed
+2026-12-03T14:30:44Z PAPER reversal_z3_h24: new day: features for 100/100 stocks
+2026-12-03T14:35:35Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T14:40:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T14:45:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T14:50:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T14:55:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T15:00:46Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T15:05:37Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T15:10:27Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T15:15:36Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T15:20:26Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T15:25:33Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-03T15:30:34Z PAPER reversal_z3_h24: ENTRY EBAY x37 @ 104.54 (z -3.08), stop 102.85, exit by 12:30
+2026-12-03T15:35:23Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T15:40:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T15:45:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T15:50:33Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T15:55:25Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:00:56Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:05:29Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:10:37Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:15:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:20:28Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:25:27Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:30:44Z PAPER reversal_z3_h24: 11:30 decision: no stock past the trigger (closest: T z=-1.75, needs <= -3)
+2026-12-03T16:35:28Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:40:30Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:45:26Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:50:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T16:55:29Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T17:00:41Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T17:05:24Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T17:10:30Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T17:15:22Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T17:20:35Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T17:25:31Z PAPER reversal_z3_h24: 1 open, watching
+2026-12-03T17:30:32Z PAPER reversal_z3_h24: EXIT EBAY time @ 106.65 (+2.02%); 12:30 decision: no stock past the trigger (closest: BIIB z=-1.70, needs <= -3)
