@@ -402,8 +402,24 @@
    0.004687942461594979
   ]
  },
- "done_slots": [],
- "positions": [],
+ "done_slots": [
+  11
+ ],
+ "positions": [
+  {
+   "sym": "EBAY",
+   "qty": 37,
+   "entry": 104.54,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-03T15:30:34Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-03T17:30:00Z",
+   "stop": 102.85337393478618,
+   "stop_order_id": "4b8b779f-8a65-4e6c-a86a-599fbe4ab281",
+   "z": -3.08
+  }
+ ],
  "closed": [],
  "halted": false,
  "summary_written": false
