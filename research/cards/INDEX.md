@@ -21,7 +21,7 @@ Check this before proposing anything. Newest at the bottom. "Before costs / afte
 | [E005](E005-overnight-hold.md) | Buy at the close, sell at the next open | REVIEWED: FAIL | Best overnight_all100_sma200: +17.3%/yr before costs but +3.7% after 0.06%/night; Sharpe 0.48 vs 0.92, p 0.12 (98% vs random nights). Valid 2022-23 -9.7%/yr. Costs eat the overnight edge. |
 | [E006](E006-stock-momentum.md) | Hold last year's top 10-20 stocks, monthly | REVIEWED: FAIL | Best mom_n10_l252: +17.9%/yr, Sharpe 0.83 vs 0.98, beats only 65% of random picks. Valid 2022-23 +19.3%/yr (info only). |
 | [E007](E007-dual-momentum.md) | SPY or EFA when stocks beat cash, else bonds | REVIEWED: FAIL | Best dualmom_l126_tlt: +10%/yr, Sharpe 0.71 vs SPY 1.08, 23% vs random. Valid 2022-23 -10.9%/yr (bonds fell with stocks in 2022). |
-| [E008](E008-spy-intraday-momentum.md) | SPY breakout above its normal intraday range, long only | FROZEN | Waiting for SPY 5-min data |
+| [E008](E008-spy-intraday-momentum.md) | SPY breakout above its normal intraday range, long only | REVIEWED: FAIL | +2.7%/yr before costs, -2.4% after (long only, no leverage), p 0.95 |
 | [B001](B001-btc-trend.md) | BTC only above its N-day average | REVIEWED: FAIL | Best btc_sma100: -19%/yr on 2021-22 train (whipsaws at 0.25%/side), beats 41% of random. |
 | [B002](B002-btc-momentum.md) | BTC when 20/60/120-day momentum votes yes | REVIEWED: FAIL | Best btc_tsmom3of3: -3%/yr train, beats 54% of random. |
 | [B003](B003-btc-turn-of-month.md) | BTC around the turn of the month | REVIEWED: FAIL (close) | Best btc_tom_m4_p2: +26.8%/yr vs BTC -25%/yr on 2021-22, beats 98% of random, but p 0.076 on only 2 years of data. Valid 2023 +14.9% (BTC +155%). |

@@ -64,3 +64,4 @@ Automated paper trading of BTC/USD on Alpaca from GitHub Actions, built from the
   a refused order is logged with Alpaca's reason and no longer crashes the pass, missed rule days are caught up, B003 trades only
   when it switches in/out (no daily drift trades), BTC sleeve value logged.
 - 2026-12-03: Tested E005 overnight, E006 momentum, E007 dual momentum, H006 H001+market filter: all FAIL. Notable: H006 shows H001 earns most of its (small) edge ON market-wide drops, so skipping them makes it worse. E008 SPY intraday momentum frozen; waiting for SPY 5-min data (py -m stocks.spy_download).
+- 2026-12-03: E008 SPY intraday momentum (long only) FAIL: +2.7%/yr gross, -2.4%/yr after costs.
