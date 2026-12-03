@@ -1,36 +1,36 @@
 {
- "last_crypto_rebalance": "2026-12-02",
- "last_rebalance": "2026-12-02",
+ "last_crypto_rebalance": "2026-12-03",
+ "last_rebalance": "2026-12-03",
  "sleeves": {
   "B003:btc_tom_m4_p2": {
-   "invested": 9941.67,
-   "shares": {
-    "BTC/USD": 0.16413796
-   },
+   "invested": 1239.59,
+   "shares": {},
    "slice_pct": 0.1
   },
   "E001:trend_sma200_month": {
-   "invested": 24075.14,
+   "decision_date": "2026-11-30",
+   "invested": 17844.83,
    "shares": {
     "DBC": 198.43696,
-    "EFA": 58.460843,
-    "SPY": 8.125142,
-    "VNQ": 62.439032
+    "SPY": 7.890303,
+    "VNQ": 61.368098
    },
    "slice_pct": 0.3
   },
   "E002:lowvol_n10_l60": {
-   "invested": 40021.85,
+   "decision_date": "2026-11-30",
+   "invested": 43878.94,
    "shares": {
-    "AAPL": 11.368478,
-    "ABBV": 13.529617,
-    "AIG": 48.345937,
-    "BRK.B": 6.76683,
-    "COST": 3.606245,
-    "JPM": 11.82733,
-    "KO": 40.257569,
-    "PG": 23.139856,
-    "UNP": 13.163423,
+    "ABBV": 13.686242997,
+    "AIG": 49.022232624,
+    "AXP": 12.397329253,
+    "BRK.B": 6.813372157,
+    "COST": 3.548257,
+    "KO": 41.174069825,
+    "MDLZ": 58.671342383,
+    "PFE": 138.430960854,
+    "PG": 22.331473,
+    "USB": 68.23206455,
     "V": 9.372228
    },
    "slice_pct": 0.4
