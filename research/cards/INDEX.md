@@ -9,6 +9,7 @@ Check this before proposing anything. Newest at the bottom. "Before costs / afte
 | H003 (not a card) | Overnight vs intraday split | Descriptive | 2016-2023 most of the 100 stocks' return came overnight (e.g. 2021 +20.9% overnight vs +4.5% intraday) |
 | [H004](H004-high-volume-gap-and-go.md) | Buy stocks gapping up >=1-2% on 2-3x opening volume when they break the first-30-min high; stop at range low, exit 15:55 | REVIEWED: FAIL | Best (gap 2%, 3x vol) +0.33bp/day after costs, +11.7bp/trade, but only ~25 trades/yr: p 0.18. Valid 2022-23 +1.2bp/day. Follow-up: same frozen rule on new stocks |
 | [H005](H005-volume-spike-continuation.md) | Buy a 5-min bar with 4-8x normal volume that closes in its top quarter; hold 30-60 min | REVIEWED: FAIL | Under +1bp/day before costs; -1.5 to -10bp/day after (fires up to 9x/day). Valid -2.3bp/day |
+| [H006](H006-reversal-market-filter.md) | H001 but skip market-wide selloffs / use market-relative drops | FROZEN | Running |
 
 ## Multi-day (daily bars, fills next open; daily/PROTOCOL.md)
 | Card | Idea | Status | Result |
@@ -17,6 +18,9 @@ Check this before proposing anything. Newest at the bottom. "Before costs / afte
 | [E002](E002-low-volatility-stocks.md) | Hold the calmest 10-20 of the 100 stocks, monthly | FAIL at holdout (passed train + validation) | Holdout 2024-26: +11.5%/yr, Sharpe 0.89 vs 1.25. Train: lowvol_n10_l60 +17.7%/yr, Sharpe 1.29 vs 0.98, vol 13% vs 18%, drawdown 23% vs 35%, beats 100% of random picks. Valid 2022-23 +7.2%/yr, Sharpe 0.63 vs 0.41. |
 | [E003](E003-weekly-reversal.md) | Buy last week's biggest losers, hold a week | REVIEWED: FAIL | Best weekrev_n10_l10: Sharpe 0.66 vs 0.98, beats 28% of random picks, ~67x turnover, 58% drawdown. |
 | [E004](E004-turn-of-month.md) | SPY only around the turn of the month | REVIEWED: FAIL | Best tom_m1_p4: +8.0%/yr, Sharpe 0.92 vs SPY 1.08 (in the market ~20% of days), 90% vs random. Valid -0.1%/yr. |
+| [E005](E005-overnight-hold.md) | Buy at the close, sell at the next open | FROZEN | Running |
+| [E006](E006-stock-momentum.md) | Hold last year's top 10-20 stocks, monthly | FROZEN | Running |
+| [E007](E007-dual-momentum.md) | SPY or EFA when stocks beat cash, else bonds | FROZEN | Running |
 | [B001](B001-btc-trend.md) | BTC only above its N-day average | REVIEWED: FAIL | Best btc_sma100: -19%/yr on 2021-22 train (whipsaws at 0.25%/side), beats 41% of random. |
 | [B002](B002-btc-momentum.md) | BTC when 20/60/120-day momentum votes yes | REVIEWED: FAIL | Best btc_tsmom3of3: -3%/yr train, beats 54% of random. |
 | [B003](B003-btc-turn-of-month.md) | BTC around the turn of the month | REVIEWED: FAIL (close) | Best btc_tom_m4_p2: +26.8%/yr vs BTC -25%/yr on 2021-22, beats 98% of random, but p 0.076 on only 2 years of data. Valid 2023 +14.9% (BTC +155%). |

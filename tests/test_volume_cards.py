@@ -113,3 +113,31 @@ def test_random_baseline_runs(st):
     u = VolU(S=12, D=40, seed=3)
     _, trades = run(u, feats(u), st, "2017-01-25", "2017-02-28", picker=random_picker(st, np.random.default_rng(0)))
     assert trades
+
+
+@pytest.mark.parametrize("card", ["H006"])
+def test_h006_no_look_ahead(card):
+    from stocks.strategies import CARDS
+    u = VolU(S=20, D=40, seed=5)
+    fe = feats(u)
+    d = 35
+    for st in CARDS[card]():
+        st.Z = min(st.Z, 0.5)
+        for slot in st.decision_slots:
+            ctx = {k: v[:, d] for k, v in fe.items()}
+            ctx.update({"bars": u.bars[:, d].copy(), "valid": u.valid[:, d].copy(), "entered": set()})
+            before = st.select(ctx, slot, set())
+            ctx["bars"][:, slot + 1:] *= np.random.default_rng(1).uniform(0.5, 1.5, size=ctx["bars"][:, slot + 1:].shape)
+            assert st.select(ctx, slot, set()) == before
+
+
+def test_h006_skip_blocks_when_market_falls():
+    from stocks.strategies import ReversalMarket
+    u = VolU(S=10, D=40, seed=6)
+    fe = feats(u)
+    d = 35
+    ctx = {k: v[:, d] for k, v in fe.items()}
+    ctx.update({"bars": u.bars[:, d].copy(), "valid": u.valid[:, d].copy(), "entered": set()})
+    ctx["bars"][:, 11, 3] = ctx["bars"][:, 0, 0] * 0.99                  # every stock -1% by 10:30
+    assert ReversalMarket(0.1, 24, mode="skip", M=0.005).select(ctx, 11, set()) == []
+    assert ReversalMarket(0.1, 24, mode="relative").scores(ctx, 11) == pytest.approx(np.zeros(10), abs=1e-3)

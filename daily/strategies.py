@@ -238,11 +238,76 @@ class TurnOfMonthBTC:
         return np.array([1.0 if on else 0.0])
 
 
+class MomentumStocks:
+    """E006: at each month end hold the N stocks (of the 100) with the highest return from L days ago to 21 days ago
+    (skip the most recent month), equal weight."""
+    kind = "selection"
+
+    def __init__(self, N=10, L=252):
+        self.N, self.L = N, L
+        self.name = f"mom_n{N}_l{L}"
+
+    def _eligible_ret(self, h):
+        out = {}
+        for i in range(len(h.symbols)):
+            if h.panel.etf[i] or h.c.shape[1] < self.L + 1:
+                continue
+            a, b = h.c[i, -(self.L + 1)], h.c[i, -22]
+            if np.isfinite(a) and np.isfinite(b) and a > 0:
+                out[i] = b / a - 1
+        return out
+
+    def weights(self, h):
+        if not month_end(h):
+            return None
+        r = self._eligible_ret(h)
+        w = np.zeros(len(h.symbols))
+        pick = sorted(r, key=lambda i: (-r[i], h.symbols[i]))[:self.N]
+        if len(pick) == self.N:
+            w[pick] = 1.0 / self.N
+        return w
+
+    def random_weights(self, h, rng):
+        if not month_end(h):
+            return None
+        pool = sorted(self._eligible_ret(h))
+        w = np.zeros(len(h.symbols))
+        if len(pool) >= self.N:
+            w[rng.choice(pool, self.N, replace=False)] = 1.0 / self.N
+        return w
+
+
+class DualMomentum:
+    """E007 (Antonacci's global equities momentum): at each month end compare L-day returns. If SPY beat SHY (cash
+    proxy), hold whichever of SPY / EFA did better; otherwise hold the bond ETF. 100% in one ETF."""
+    kind = "timing"
+
+    def __init__(self, L=252, bond="IEF"):
+        self.L, self.bond = L, bond
+        self.name = f"dualmom_l{L}_{bond.lower()}"
+
+    def weights(self, h):
+        if not month_end(h):
+            return None
+        idx = h.panel.index
+        w = np.zeros(len(h.symbols))
+        if h.c.shape[1] < self.L + 1 or not all(s in idx for s in ("SPY", "EFA", "SHY", self.bond)):
+            return w
+        r = {s: h.c[idx[s], -1] / h.c[idx[s], -(self.L + 1)] - 1 for s in ("SPY", "EFA", "SHY")}
+        if not all(np.isfinite(v) for v in r.values()):
+            return w
+        pick = ("SPY" if r["SPY"] >= r["EFA"] else "EFA") if r["SPY"] > r["SHY"] else self.bond
+        w[idx[pick]] = 1.0
+        return w
+
+
 CARDS = {
     "E001": lambda: [TrendETF(s, c) for s in ("sma200", "ret12m") for c in ("month", "week")],
     "E002": lambda: [LowVol(N, L) for N in (10, 20) for L in (60, 250)],
     "E003": lambda: [WeeklyReversal(N, L) for N in (5, 10) for L in (5, 10)],
     "E004": lambda: [TurnOfMonth(b, a) for b, a in ((1, 3), (2, 3), (1, 4), (3, 3))],
+    "E006": lambda: [MomentumStocks(N, L) for N in (10, 20) for L in (252, 126)],
+    "E007": lambda: [DualMomentum(L, b) for L in (252, 126) for b in ("IEF", "TLT")],
     "B001": lambda: [TrendBTC(N) for N in (20, 50, 100, 200)],
     "B002": lambda: [MomentumBTC(n, s) for n in (2, 3) for s in (False, True)],
     "B003": lambda: [TurnOfMonthBTC(a, b) for a, b in ((4, 2), (2, 2), (4, 4), (6, 2))],
@@ -252,6 +317,8 @@ BENCHMARKS = {"E001": lambda: Benchmark(FABER5, "Faber-5 ETFs equal weight"),
               "E002": lambda: Benchmark(None, "all 100 stocks equal weight"),
               "E003": lambda: Benchmark(None, "all 100 stocks equal weight"),
               "E004": lambda: Benchmark(["SPY"], "SPY buy and hold"),
+              "E006": lambda: Benchmark(None, "all 100 stocks equal weight"),
+              "E007": lambda: Benchmark(["SPY"], "SPY buy and hold"),
               "B001": lambda: Benchmark(["BTC/USD"], "BTC buy and hold"),
               "B002": lambda: Benchmark(["BTC/USD"], "BTC buy and hold"),
               "B003": lambda: Benchmark(["BTC/USD"], "BTC buy and hold")}

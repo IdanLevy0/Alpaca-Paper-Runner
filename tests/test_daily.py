@@ -154,3 +154,22 @@ def test_research_runs_end_to_end_on_fake_data(monkeypatch):
     res, bench, bname, periods = RS.run_card("B001", n_random=5, panel=q)
     text, _, _ = RS.report("B001", res, bench, bname, periods)
     assert "btc_sma" in text
+
+
+def test_dual_momentum_and_overnight_basics():
+    from daily.strategies import DualMomentum, MomentumStocks
+    syms = ["SPY", "EFA", "SHY", "IEF", "TLT"] + [f"S{i}" for i in range(12)]
+    n = 400
+    base = fake_panel(n_stocks=12, n_days=n, seed=2)
+    c = np.vstack([np.linspace(100, 200, n), np.linspace(100, 150, n), np.full(n, 100.0), np.full(n, 100.0),
+                   np.full(n, 100.0), base.c[6:]])
+    p = Panel(syms, trading_days(n=n), c.copy(), c.copy(), c.copy(), c, np.ones_like(c),
+              np.array([True] * 5 + [False] * 12))
+    t = next(t for t in range(300, 399) if month_end(History(p, t)))
+    w = DualMomentum(252, "IEF").weights(History(p, t))
+    assert w[p.index["SPY"]] == 1.0 and w.sum() == 1.0
+    p.c[0, :] = np.linspace(200, 100, n)                                    # SPY falling: go to bonds
+    w = DualMomentum(252, "IEF").weights(History(p, t))
+    assert w[p.index["IEF"]] == 1.0
+    w = MomentumStocks(5, 252).weights(History(p, t))
+    assert w.sum() == pytest.approx(1.0) and not any(w[:5])

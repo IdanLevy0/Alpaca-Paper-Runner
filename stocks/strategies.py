@@ -140,6 +140,35 @@ class VolSpike:
         return None, self.H, float(ctx["bars"][i, slot, 2])
 
 
+class ReversalMarket(Reversal):
+    """H6 (card H006): H001 plus a market check. mode "skip": no new buys at a check time when the equal-weight
+    average last-60-minute return of all valid stocks is <= -M. mode "relative": z uses the stock's last-60-minute
+    return MINUS that market average (buy only drops that are the stock's own, not the market's)."""
+
+    def __init__(self, Z=3.0, H=24, K=5, mode="skip", M=0.003):
+        super().__init__(Z, H, K)
+        self.mode, self.M = mode, M
+        self.name = f"revmkt_{mode}" + (f"{M * 100:g}" if mode == "skip" else "") + f"_z{Z:g}_h{H}"
+
+    def _rets(self, ctx, slot):
+        c = ctx["bars"][:, slot, 3].astype(np.float64)
+        prev = (ctx["bars"][:, slot - 12, 3] if slot >= 12 else ctx["bars"][:, 0, 0]).astype(np.float64)
+        with np.errstate(divide="ignore", invalid="ignore"):
+            r = c / prev - 1
+        ok = ctx["valid"] & np.isfinite(r)
+        return r, (float(np.mean(r[ok])) if ok.any() else 0.0)
+
+    def scores(self, ctx, slot):
+        r, mkt = self._rets(ctx, slot)
+        with np.errstate(divide="ignore", invalid="ignore"):
+            return ((r - mkt) if self.mode == "relative" else r) / ctx["sigma60"]
+
+    def select(self, ctx, slot, held):
+        if self.mode == "skip" and self._rets(ctx, slot)[1] <= -self.M:
+            return []
+        return super().select(ctx, slot, held)
+
+
 # Hypothesis cards (research/cards/H###-*.md) -> the exact variants pre-registered on that card.
 # The Quant agent adds a new entry here when a card is approved; existing entries are never edited.
 CARDS = {
@@ -147,6 +176,8 @@ CARDS = {
     "H002": lambda: [LateMomentum(K, m) for K in (5, 10) for m in (False, True)],
     "H004": lambda: [GapGo(G, R) for G in (0.01, 0.02) for R in (2.0, 3.0)],
     "H005": lambda: [VolSpike(R, H) for R in (4.0, 8.0) for H in (6, 12)],
+    "H006": lambda: [ReversalMarket(3.0, 24, mode="skip", M=0.003), ReversalMarket(3.0, 24, mode="skip", M=0.005),
+                     ReversalMarket(3.0, 24, mode="relative"), ReversalMarket(2.0, 24, mode="relative")],
 }
 
 
