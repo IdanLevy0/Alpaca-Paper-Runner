@@ -40,6 +40,9 @@ class FakeClient:
         self.orders.append(("sell",) + a)
         return {"id": "x"}
 
+    def position_qty(self, sym):
+        return 1e9
+
 
 SLEEVE = {"card": "E001", "variant": "trend_sma200_month", "stage": "learning", "vol": 0.08, "universe": FABER5}
 
@@ -203,3 +206,63 @@ def test_existing_sleeve_without_record_is_resized():
     assert L.resized(sl, {"shares": {"SPY": 1.0}, "invested": 100.0})
     assert not L.resized(sl, {"shares": {}, "invested": 0.0, "slice_pct": 0.30})
     assert not L.resized(sl, {})
+
+
+def test_refused_order_is_logged_and_others_continue():
+    p = fake_panel(seed=4)
+    k = 400
+    fc = FakeClient(p, k)
+    calls = []
+
+    class Refused(Exception):
+        response = type("R", (), {"status_code": 403, "text": '{"message":"insufficient qty available"}'})()
+
+    def buy(*a):
+        calls.append(a[0])
+        if len(calls) == 1:
+            raise Refused()
+        return {"id": "x"}
+    fc.buy_notional = buy
+    fc.wait_filled = lambda oid: {"status": "filled", "filled_qty": 1.0, "filled_avg_price": 100.0}
+    fc.position_qty = lambda s: 1e9
+    st = L.load_state()
+    notes = L.step(fc, at(p, k), st, live=True, sleeves=[dict(SLEEVE)])
+    assert any("REFUSED" in n and "insufficient qty" in n for n in notes) and len(calls) >= 2
+    assert st["last_rebalance"] == p.dates[k]                      # no retry every 5 minutes
+
+
+def test_sell_never_exceeds_account_position():
+    p = fake_panel(seed=4)
+    k = next(k for k in range(380, 470) if p.dates[k][:7] != p.dates[k - 1][:7])
+    fc = FakeClient(p, k)
+    sold = []
+    fc.sell_qty = lambda s, q, c: sold.append((s, q)) or {"id": "x"}
+    fc.buy_notional = lambda *a: {"id": "x"}
+    fc.wait_filled = lambda oid: {"status": "filled", "filled_qty": 0.1, "filled_avg_price": 100.0}
+    fc.position_qty = lambda s: 0.5
+    st = L.load_state()
+    st["sleeves"]["E001:trend_sma200_month"] = {"shares": {"DBC": 1000.0}, "invested": 1.0,
+                                                "slice_pct": 0.05, "decision_date": ""}
+    L.step(fc, at(p, k), st, live=True, sleeves=[dict(SLEEVE)])
+    assert sold and all(q <= 0.5 for _, q in sold)
+
+
+def test_missed_rule_day_is_caught_up():
+    p = fake_panel(seed=4)
+    k = next(k for k in range(380, 470) if p.dates[k][:7] != p.dates[k - 1][:7]) + 1   # day AFTER the rule day
+    fc = FakeClient(p, k)
+    st = L.load_state()
+    st["sleeves"]["E001:trend_sma200_month"] = {"shares": {"SPY": 0.01}, "invested": 1.0, "slice_pct": 0.05,
+                                                "decision_date": "2000-01-01"}
+    notes = L.step(fc, at(p, k), st, live=False, sleeves=[dict(SLEEVE)])
+    assert any("catch-up" in n for n in notes)
+    assert st["sleeves"]["E001:trend_sma200_month"]["decision_date"] > "2000-01-01"
+
+
+def test_crypto_sleeve_does_not_trade_daily_drift():
+    fc = FakeCrypto()
+    st = L.load_state()
+    L.step_crypto(fc, _utc("2026-04-27"), st, False, [BTC_SLEEVE])
+    n_before = len(st["sleeves"]["B003:btc_tom_m4_p2"]["shares"])
+    fc.equity = lambda: 120000.0                                        # account grew: no top-up trade
+    assert L.step_crypto(fc, _utc("2026-04-28"), st, False, [BTC_SLEEVE]) == [] and n_before == 1

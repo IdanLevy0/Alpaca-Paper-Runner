@@ -58,3 +58,8 @@ Automated paper trading of BTC/USD on Alpaca from GitHub Actions, built from the
 - 2026-11-11 evening: Reset state/daily/state.json (DRY run had written pretend holdings for E001/E002 and last_rebalance). Dry rows moved to state/daily/dry_run_2026-11-11*.csv. DRY mode now writes only dry_* files. Workflow already checks out main and retries the state push (commit a0e98a4). DAILY_ENABLED=true set by Idan; first live sleeve buys due after 09:35 ET Nov 12.
 - 2026-11-12 00:05 UTC: B003 crypto pass hit 429 (anonymous crypto data rate limit); next pass OK, no trade (not month end). Daily client now sends keys for crypto bars.
 - 2026-11-16: Idan chose to use the whole paper account. Slices: E002 40%, E001 30%, B003 10%, H001 20% (BUDGET_PCT 0.20, ~$4k/trade); volatility caps dropped. Existing sleeves top up on the next daily pass ("slice resized").
+- 2026-12-03: Fixed the every-5-minutes failures (since Dec 1). Cause: sleeves recorded fractional shares rounded UP to 6 decimals,
+  and BTC fees are taken in BTC, so full exits asked to sell slightly more than the account held -> Alpaca 403 -> crash -> retry
+  every pass. Also the Dec 1 monthly E1/E2 rebalance never happened. Fixes: sells capped at the real position, 9-decimal records,
+  a refused order is logged with Alpaca's reason and no longer crashes the pass, missed rule days are caught up, B003 trades only
+  when it switches in/out (no daily drift trades), BTC sleeve value logged.

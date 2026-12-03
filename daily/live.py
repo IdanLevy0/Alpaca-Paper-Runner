@@ -104,6 +104,21 @@ def targets(panel, sl):
     return {panel.symbols[i]: float(w) for i, w in enumerate(W[t]) if w > 0}, bool(R[t])
 
 
+def latest_decision(panel, sl):
+    """Date of the most recent rule day at or before yesterday (so a missed rule day is caught up later)."""
+    st = strategy_for(sl["card"], sl["variant"])
+    t = len(panel.dates) - 2
+    _, R = decide(panel, st, 0, t)
+    days = [i for i in range(t + 1) if R[i]]
+    return str(panel.dates[days[-1]]) if days else ""
+
+
+def order_error(e):
+    """Alpaca's own reason for a refused order (e.g. insufficient qty), keys never included."""
+    body = getattr(getattr(e, "response", None), "text", "") or ""
+    return f"{type(e).__name__} {getattr(getattr(e, 'response', None), 'status_code', '')}: {body[:200]}"
+
+
 def step(client, now, st, live, sleeves=None):
     sleeves = [s for s in C.SLEEVES if not s["card"].startswith("B")] if sleeves is None else sleeves
     notes = []
@@ -132,11 +147,14 @@ def step(client, now, st, live, sleeves=None):
         key = f"{sl['card']}:{sl['variant']}"
         mine = st["sleeves"].setdefault(key, {"shares": {}, "invested": 0.0})
         w, rebalance_day = targets(panel, sl)
+        decided = latest_decision(panel, sl)
         first = not mine["shares"] and mine["invested"] == 0.0
         size_changed = resized(sl, mine) and not first
-        if not (rebalance_day or first or size_changed):
+        missed = bool(decided) and mine.get("decision_date", "") < decided and not first
+        if not (rebalance_day or first or size_changed or missed):
             continue
         mine["slice_pct"] = slice_pct(sl)
+        mine["decision_date"] = decided
         budget = equity * slice_pct(sl)
         for s in sorted(set(w) | set(mine["shares"])):
             px = prices.get(s)
@@ -147,27 +165,36 @@ def step(client, now, st, live, sleeves=None):
             diff = w.get(s, 0.0) * budget - have
             if abs(diff) >= C.MIN_ORDER_USD:
                 plan.append((key, s, diff, px))
-        why = "first day" if first else "slice resized" if size_changed else "rule day"
+        why = "first day" if first else "slice resized" if size_changed else "rule day" if rebalance_day \
+            else f"catch-up of the {decided} decision"
         notes.append(f"{key}: rebalance ({why}), {len(w)} holdings")
     for key, s, diff, px in sorted(plan, key=lambda p: p[2]):          # sells first
         mine = st["sleeves"][key]
         coid = f"{C.ORDER_PREFIX}{key.split(':')[0]}-{s}-{today}-{'s' if diff < 0 else 'b'}"
         if diff < 0:
             qty = min(mine["shares"].get(s, 0.0), round(-diff / px, 6))
+            if live:
+                qty = min(qty, client.position_qty(s))        # never ask to sell more than the account holds
             if qty <= 0:
                 continue
-            fill = client.wait_filled(client.sell_qty(s, qty, coid)["id"]) if live else \
-                {"status": "filled", "filled_qty": qty, "filled_avg_price": px}
             sign = -1
         else:
-            fill = client.wait_filled(client.buy_notional(s, round(diff, 2), coid)["id"]) if live else \
-                {"status": "filled", "filled_qty": round(diff / px, 6), "filled_avg_price": px}
             sign = 1
+        try:
+            if sign < 0:
+                fill = client.wait_filled(client.sell_qty(s, qty, coid)["id"]) if live else \
+                    {"status": "filled", "filled_qty": qty, "filled_avg_price": px}
+            else:
+                fill = client.wait_filled(client.buy_notional(s, round(diff, 2), coid)["id"]) if live else \
+                    {"status": "filled", "filled_qty": round(diff / px, 6), "filled_avg_price": px}
+        except Exception as e:                                # one refused order must not stop the others
+            notes.append(f"{key}: {s} order REFUSED {order_error(e)}")
+            continue
         if fill.get("status") != "filled":
             notes.append(f"{key}: {s} order {fill.get('status')}")
             continue
         q, p = float(fill["filled_qty"]), float(fill["filled_avg_price"])
-        mine["shares"][s] = round(mine["shares"].get(s, 0.0) + sign * q, 6)
+        mine["shares"][s] = round(mine["shares"].get(s, 0.0) + sign * q, 9)
         if mine["shares"][s] <= 1e-6:
             mine["shares"].pop(s)
         mine["invested"] = round(mine["invested"] + sign * q * p, 2)
@@ -177,6 +204,8 @@ def step(client, now, st, live, sleeves=None):
         notes.append(f"{key}: {'BUY' if sign > 0 else 'SELL'} {s} {q:g} @ {p:.2f}")
     st["last_rebalance"] = today
     for key, mine in st["sleeves"].items():
+        if key.startswith("B"):
+            continue                                          # BTC sleeves are valued in step_crypto
         value = sum(q * prices.get(s, 0.0) for s, q in mine["shares"].items())
         append_csv(VALUES_FILE, {"date": today, "sleeve": key, "value": round(value, 2), "invested": mine["invested"]})
     return notes
@@ -196,32 +225,49 @@ def step_crypto(client, now, st, live, sleeves):
         key = f"{sl['card']}:{sl['variant']}"
         mine = st["sleeves"].setdefault(key, {"shares": {}, "invested": 0.0})
         w, _ = targets(panel, sl)
+        want_in, held = w.get(sym, 0.0) > 0, mine["shares"].get(sym, 0.0)
+        first_sized = mine.get("slice_pct") is None
         mine["slice_pct"] = slice_pct(sl)
-        diff = w.get(sym, 0.0) * equity * slice_pct(sl) - mine["shares"].get(sym, 0.0) * px
-        if abs(diff) < C.MIN_ORDER_USD:
+        if want_in == (held > 0) and not (want_in and first_sized):
+            continue                                   # in and staying in, or out and staying out: no drift trades
+        coid = f"{C.ORDER_PREFIX}{sl['card']}-BTC-{today}-{'b' if want_in else 's'}"
+        try:
+            if want_in:
+                usd = round(w[sym] * equity * slice_pct(sl) - held * px, 2)
+                if usd < C.MIN_ORDER_USD:
+                    continue
+                fill = client.wait_filled(client.crypto_buy_notional(sym, usd, coid)["id"]) if live else \
+                    {"status": "filled", "filled_qty": round(usd / px, 9), "filled_avg_price": px}
+                sign = 1
+            else:
+                qty = min(held, client.position_qty("BTCUSD")) if live else held   # fees are taken in BTC
+                if qty <= 0:
+                    mine["shares"].pop(sym, None)
+                    continue
+                fill = client.wait_filled(client.crypto_sell_qty(sym, qty, coid)["id"]) if live else \
+                    {"status": "filled", "filled_qty": qty, "filled_avg_price": px}
+                sign = -1
+        except Exception as e:
+            notes.append(f"{key}: BTC order REFUSED {order_error(e)}")
             continue
-        coid = f"{C.ORDER_PREFIX}{sl['card']}-BTC-{today}-{'s' if diff < 0 else 'b'}"
-        if diff < 0:
-            qty = min(mine["shares"].get(sym, 0.0), round(-diff / px, 9))
-            fill = client.wait_filled(client.crypto_sell_qty(sym, qty, coid)["id"]) if live else \
-                {"status": "filled", "filled_qty": qty, "filled_avg_price": px}
-            sign = -1
-        else:
-            fill = client.wait_filled(client.crypto_buy_notional(sym, round(diff, 2), coid)["id"]) if live else \
-                {"status": "filled", "filled_qty": round(diff / px, 9), "filled_avg_price": px}
-            sign = 1
         if fill.get("status") != "filled":
             notes.append(f"{key}: BTC order {fill.get('status')}")
             continue
         q, p = float(fill["filled_qty"]), float(fill["filled_avg_price"])
-        mine["shares"][sym] = round(mine["shares"].get(sym, 0.0) + sign * q, 9)
-        if mine["shares"][sym] <= 1e-9:
-            mine["shares"].pop(sym)
+        if sign > 0:
+            mine["shares"][sym] = round(held + q, 9)
+        else:
+            mine["shares"].pop(sym, None)              # out of the trade: drop any fee dust from the record
         mine["invested"] = round(mine["invested"] + sign * q * p, 2)
         append_csv(TRADES_FILE, {"date": today, "time": now.isoformat(timespec="seconds"), "sleeve": key, "symbol": sym,
                                  "side": "buy" if sign > 0 else "sell", "qty": q, "price": p,
                                  "decision_price": round(px, 2), "usd": round(q * p, 2)})
         notes.append(f"{key}: {'BUY' if sign > 0 else 'SELL'} BTC {q:g} @ {p:.2f}")
+    for sl in sleeves:
+        key = f"{sl['card']}:{sl['variant']}"
+        mine = st["sleeves"].get(key, {"shares": {}, "invested": 0.0})
+        append_csv(VALUES_FILE, {"date": today, "sleeve": key,
+                                 "value": round(mine["shares"].get(sym, 0.0) * px, 2), "invested": mine["invested"]})
     st["last_crypto_rebalance"] = today
     return notes
 
