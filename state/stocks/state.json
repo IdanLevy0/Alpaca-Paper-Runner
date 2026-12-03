@@ -405,7 +405,9 @@
  "done_slots": [
   11,
   23,
-  35
+  35,
+  47,
+  59
  ],
  "positions": [],
  "closed": [
@@ -416,5 +418,5 @@
   }
  ],
  "halted": false,
- "summary_written": false
+ "summary_written": true
 }
