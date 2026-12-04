@@ -403,7 +403,8 @@
   ]
  },
  "done_slots": [
-  11
+  11,
+  23
  ],
  "positions": [
   {
@@ -418,6 +419,19 @@
    "stop": 305.7626396462069,
    "stop_order_id": "c9a49128-f43f-4bec-a5d3-dad64e61f303",
    "z": -3.08
+  },
+  {
+   "sym": "CMCSA",
+   "qty": 156,
+   "entry": 25.01,
+   "entry_slot": 24,
+   "exit_slot": 48,
+   "entry_time": "2026-12-04T16:30:37Z",
+   "decision_time": "11:30",
+   "exit_at": "2026-12-04T18:30:00Z",
+   "stop": 24.70522147625747,
+   "stop_order_id": "4f1ed1eb-d87b-4951-a590-111e62473115",
+   "z": -4.07
   }
  ],
  "closed": [],
