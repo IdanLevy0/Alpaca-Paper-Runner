@@ -1,4 +1,3 @@
-2026-11-10T18:05:31Z PAPER reversal_z3_h24: 0 open, watching
 2026-11-10T18:09:44Z PAPER reversal_z3_h24: 0 open, watching
 2026-11-10T18:10:36Z PAPER reversal_z3_h24: 0 open, watching
 2026-11-10T18:15:41Z PAPER reversal_z3_h24: 0 open, watching
@@ -1498,3 +1497,4 @@
 2026-12-07T19:00:42Z PAPER reversal_z3_h24: 0 open, watching
 2026-12-07T19:05:36Z PAPER reversal_z3_h24: 0 open, watching
 2026-12-07T19:10:24Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-07T19:35:34Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: MDT z=-1.23, needs <= -3)
