@@ -408,19 +408,6 @@
  ],
  "positions": [
   {
-   "sym": "UPS",
-   "qty": 33,
-   "entry": 116.74,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-07T15:30:43Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-07T17:30:00Z",
-   "stop": 115.69884049203456,
-   "stop_order_id": "60e9ff88-70db-4ea1-a08a-e60eb8da60fd",
-   "z": -5.01
-  },
-  {
    "sym": "HD",
    "qty": 11,
    "entry": 353.15,
@@ -439,8 +426,28 @@
    "sym": "IBM",
    "ret": -0.01404876613585393,
    "pnl": -53.4800000000007
+  },
+  {
+   "sym": "UPS",
+   "ret": -0.0009422648620867058,
+   "pnl": -3.6299999999999812
   }
  ],
  "halted": false,
- "summary_written": false
+ "summary_written": false,
+ "_closed_this_pass": [
+  {
+   "sym": "UPS",
+   "qty": 33,
+   "entry": 116.74,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-07T15:30:43Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-07T17:30:00Z",
+   "stop": 115.69884049203456,
+   "stop_order_id": "60e9ff88-70db-4ea1-a08a-e60eb8da60fd",
+   "z": -5.01
+  }
+ ]
 }
