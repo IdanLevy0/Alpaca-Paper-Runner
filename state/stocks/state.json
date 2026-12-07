@@ -431,22 +431,15 @@
    "stop": 349.07365806995375,
    "stop_order_id": "f96db42f-845b-4dcd-997e-2c70efbddaab",
    "z": -3.22
-  },
-  {
-   "sym": "IBM",
-   "qty": 14,
-   "entry": 271.91,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-07T15:30:43Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-07T17:30:00Z",
-   "stop": 268.153813886041,
-   "stop_order_id": "91462220-6810-4e78-ac08-17d027a45180",
-   "z": -3.21
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "sym": "IBM",
+   "ret": -0.01404876613585393,
+   "pnl": -53.4800000000007
+  }
+ ],
  "halted": false,
  "summary_written": false
 }
