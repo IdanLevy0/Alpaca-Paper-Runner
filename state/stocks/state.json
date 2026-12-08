@@ -420,19 +420,6 @@
    "z": -4.02
   },
   {
-   "sym": "DAL",
-   "qty": 48,
-   "entry": 79.47,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-08T15:30:35Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-08T17:30:00Z",
-   "stop": 78.3500211929449,
-   "stop_order_id": "2630966d-a58f-4c2a-b28f-2841085375dd",
-   "z": -3.68
-  },
-  {
    "sym": "F",
    "qty": 329,
    "entry": 11.8,
@@ -459,7 +446,13 @@
    "z": -3.1
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "sym": "DAL",
+   "ret": -0.014554750220208912,
+   "pnl": -55.51996800000006
+  }
+ ],
  "halted": false,
  "summary_written": false
 }
