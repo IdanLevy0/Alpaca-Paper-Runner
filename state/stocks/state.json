@@ -406,9 +406,24 @@
   11,
   23,
   35,
-  47
+  47,
+  59
  ],
- "positions": [],
+ "positions": [
+  {
+   "sym": "C",
+   "qty": 34,
+   "entry": 111.567059,
+   "entry_slot": 60,
+   "exit_slot": 77,
+   "entry_time": "2026-12-08T19:30:35Z",
+   "decision_time": "14:30",
+   "exit_at": "2026-12-08T20:55:00Z",
+   "stop": 110.30940958080825,
+   "stop_order_id": "331b524f-54d4-4239-a5aa-56867032070e",
+   "z": -3.42
+  }
+ ],
  "closed": [
   {
    "sym": "DAL",
