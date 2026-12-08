@@ -404,34 +404,22 @@
  },
  "done_slots": [
   11,
-  23
+  23,
+  35
  ],
  "positions": [
   {
-   "sym": "F",
-   "qty": 329,
-   "entry": 11.8,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-08T15:30:35Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-08T17:30:00Z",
-   "stop": 11.636831219918411,
-   "stop_order_id": "bc15c80a-196b-46a9-84ee-1d06f04c7646",
-   "z": -3.23
-  },
-  {
-   "sym": "PSX",
-   "qty": 15,
-   "entry": 246.3,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-08T15:30:35Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-08T17:30:00Z",
-   "stop": 243.02320734713192,
-   "stop_order_id": "cc6093e8-df01-45ab-be94-e1c452588255",
-   "z": -3.1
+   "sym": "C",
+   "qty": 34,
+   "entry": 112.74,
+   "entry_slot": 36,
+   "exit_slot": 60,
+   "entry_time": "2026-12-08T17:35:25Z",
+   "decision_time": "12:30",
+   "exit_at": "2026-12-08T19:30:00Z",
+   "stop": 111.4691285009164,
+   "stop_order_id": "505d8100-4105-4476-ab0f-28e1cc876d26",
+   "z": -3.01
   }
  ],
  "closed": [
@@ -444,9 +432,18 @@
    "sym": "AAL",
    "ret": -0.01660839160839156,
    "pnl": -64.59999999999982
+  },
+  {
+   "sym": "F",
+   "ret": -0.003389830508474634,
+   "pnl": -13.160000000000304
+  },
+  {
+   "sym": "PSX",
+   "ret": 0.0035728786033293325,
+   "pnl": 13.199999999999932
   }
  ],
  "halted": false,
- "summary_written": false,
- "_closed_this_pass": []
+ "summary_written": false
 }
