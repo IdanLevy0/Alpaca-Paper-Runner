@@ -406,9 +406,37 @@
   11,
   23,
   35,
-  47
+  47,
+  59
  ],
- "positions": [],
+ "positions": [
+  {
+   "sym": "USB",
+   "qty": 70,
+   "entry": 54.85,
+   "entry_slot": 60,
+   "exit_slot": 77,
+   "entry_time": "2026-12-09T19:30:42Z",
+   "decision_time": "14:30",
+   "exit_at": "2026-12-09T20:55:00Z",
+   "stop": 54.38928898249022,
+   "stop_order_id": "8243d80e-b20e-4044-a036-a84882c6604c",
+   "z": -3.55
+  },
+  {
+   "sym": "JPM",
+   "qty": 12,
+   "entry": 308.923333,
+   "entry_slot": 60,
+   "exit_slot": 77,
+   "entry_time": "2026-12-09T19:30:42Z",
+   "decision_time": "14:30",
+   "exit_at": "2026-12-09T20:55:00Z",
+   "stop": 306.3119594600831,
+   "stop_order_id": "f39618cf-367d-4d6e-bc10-3ae1a3d63be7",
+   "z": -3.26
+  }
+ ],
  "closed": [
   {
    "sym": "ADBE",
