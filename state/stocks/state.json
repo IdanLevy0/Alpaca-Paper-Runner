@@ -402,8 +402,24 @@
    0.003917603596031468
   ]
  },
- "done_slots": [],
- "positions": [],
+ "done_slots": [
+  11
+ ],
+ "positions": [
+  {
+   "sym": "ADBE",
+   "qty": 18,
+   "entry": 211.37,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-09T15:30:39Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-09T17:30:00Z",
+   "stop": 207.7589986458071,
+   "stop_order_id": "98768cb8-07de-47ab-aab1-7d9679e394f6",
+   "z": -3.79
+  }
+ ],
  "closed": [],
  "halted": false,
  "summary_written": false
