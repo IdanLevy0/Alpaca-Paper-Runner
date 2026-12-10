@@ -402,8 +402,76 @@
    0.0039333901387208015
   ]
  },
- "done_slots": [],
- "positions": [],
+ "done_slots": [
+  11
+ ],
+ "positions": [
+  {
+   "sym": "UPS",
+   "qty": 35,
+   "entry": 108.62,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-10T15:30:30Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-10T17:30:00Z",
+   "stop": 107.57691856107074,
+   "stop_order_id": "9ce1c16c-160b-4cc3-8a5e-e2c6dbe9a591",
+   "z": -4.8
+  },
+  {
+   "sym": "EBAY",
+   "qty": 37,
+   "entry": 102.95,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-10T15:30:30Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-10T17:30:00Z",
+   "stop": 101.41853518284377,
+   "stop_order_id": "10fe9dd6-1b74-404d-9c60-66502bceb223",
+   "z": -4.57
+  },
+  {
+   "sym": "MET",
+   "qty": 40,
+   "entry": 95.82,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-10T15:30:30Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-10T17:30:00Z",
+   "stop": 94.96511826806191,
+   "stop_order_id": "571818d2-9523-45dd-a100-22ea63277cbe",
+   "z": -4.19
+  },
+  {
+   "sym": "SLB",
+   "qty": 81,
+   "entry": 47.024568,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-10T15:30:30Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-10T17:30:00Z",
+   "stop": 46.4558033504747,
+   "stop_order_id": "72d61782-e874-45d5-8d10-a9c6d50643d0",
+   "z": -3.74
+  },
+  {
+   "sym": "PYPL",
+   "qty": 70,
+   "entry": 54.74,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-10T15:30:30Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-10T17:30:00Z",
+   "stop": 54.00390950349772,
+   "stop_order_id": "4d9d9ac2-570c-4a0d-affc-75054ee3c0ca",
+   "z": -3.51
+  }
+ ],
  "closed": [],
  "halted": false,
  "summary_written": false
