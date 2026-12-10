@@ -404,62 +404,10 @@
  },
  "done_slots": [
   11,
-  23
+  23,
+  35
  ],
- "positions": [
-  {
-   "sym": "UPS",
-   "qty": 35,
-   "entry": 108.62,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-10T15:30:30Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-10T17:30:00Z",
-   "stop": 107.57691856107074,
-   "stop_order_id": "9ce1c16c-160b-4cc3-8a5e-e2c6dbe9a591",
-   "z": -4.8
-  },
-  {
-   "sym": "SLB",
-   "qty": 81,
-   "entry": 47.024568,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-10T15:30:30Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-10T17:30:00Z",
-   "stop": 46.4558033504747,
-   "stop_order_id": "72d61782-e874-45d5-8d10-a9c6d50643d0",
-   "z": -3.74
-  },
-  {
-   "sym": "PYPL",
-   "qty": 70,
-   "entry": 54.74,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-10T15:30:30Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-10T17:30:00Z",
-   "stop": 54.00390950349772,
-   "stop_order_id": "4d9d9ac2-570c-4a0d-affc-75054ee3c0ca",
-   "z": -3.51
-  },
-  {
-   "sym": "MET",
-   "qty": 40,
-   "entry": 94.77,
-   "entry_slot": 24,
-   "exit_slot": 48,
-   "entry_time": "2026-12-10T16:30:37Z",
-   "decision_time": "11:30",
-   "exit_at": "2026-12-10T18:30:00Z",
-   "stop": 93.92448610169305,
-   "stop_order_id": "76c66667-beee-4149-b8e5-d4a6bb4e801e",
-   "z": -3.18
-  }
- ],
+ "positions": [],
  "closed": [
   {
    "sym": "EBAY",
@@ -470,6 +418,26 @@
    "sym": "MET",
    "ret": -0.009434356084324746,
    "pnl": -36.159999999999854
+  },
+  {
+   "sym": "UPS",
+   "ret": 0.012152458110844977,
+   "pnl": 46.19999999999976
+  },
+  {
+   "sym": "SLB",
+   "ret": 0.006920467615991743,
+   "pnl": 26.35999199999994
+  },
+  {
+   "sym": "PYPL",
+   "ret": 0.00073072707343802,
+   "pnl": 2.7999999999999403
+  },
+  {
+   "sym": "MET",
+   "ret": -0.009581091062572544,
+   "pnl": -36.32000000000005
   }
  ],
  "halted": false,
