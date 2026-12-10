@@ -420,19 +420,6 @@
    "z": -4.8
   },
   {
-   "sym": "EBAY",
-   "qty": 37,
-   "entry": 102.95,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-10T15:30:30Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-10T17:30:00Z",
-   "stop": 101.41853518284377,
-   "stop_order_id": "10fe9dd6-1b74-404d-9c60-66502bceb223",
-   "z": -4.57
-  },
-  {
    "sym": "MET",
    "qty": 40,
    "entry": 95.82,
@@ -472,7 +459,13 @@
    "z": -3.51
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "sym": "EBAY",
+   "ret": -0.015541525012141899,
+   "pnl": -59.200000000000315
+  }
+ ],
  "halted": false,
  "summary_written": false
 }
