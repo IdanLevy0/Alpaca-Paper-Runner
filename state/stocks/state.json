@@ -402,8 +402,37 @@
    0.0038605793543214717
   ]
  },
- "done_slots": [],
- "positions": [],
+ "done_slots": [
+  11
+ ],
+ "positions": [
+  {
+   "sym": "COST",
+   "qty": 3,
+   "entry": 1058.14,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-11T15:30:24Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-11T17:30:00Z",
+   "stop": 1049.8398701455747,
+   "stop_order_id": "4bdd615e-a1f1-4df1-b577-c3213eed2e80",
+   "z": -3.17
+  },
+  {
+   "sym": "XOM",
+   "qty": 24,
+   "entry": 152.64,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-11T15:30:24Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-11T17:30:00Z",
+   "stop": 151.46144233471273,
+   "stop_order_id": "9c61dd1d-80bc-4708-bcd2-f4cff31ec131",
+   "z": -3.12
+  }
+ ],
  "closed": [],
  "halted": false,
  "summary_written": false
