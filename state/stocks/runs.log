@@ -1,4 +1,3 @@
-2026-11-17T19:25:18Z PAPER reversal_z3_h24: 0 open, watching
 2026-11-17T19:30:25Z PAPER reversal_z3_h24: ENTRY NKE x109 @ 36.26 (z -4.48), stop 35.79, exit by 15:55
 2026-11-17T19:35:17Z PAPER reversal_z3_h24: 1 open, watching
 2026-11-17T19:40:33Z PAPER reversal_z3_h24: 1 open, watching
@@ -1498,3 +1497,4 @@
 2026-12-14T17:15:33Z PAPER reversal_z3_h24: 4 open, watching
 2026-12-14T17:20:26Z PAPER reversal_z3_h24: EXIT GILD stop @ 159.12 (-1.11%)
 2026-12-14T17:25:21Z PAPER reversal_z3_h24: 3 open, watching
+2026-12-14T17:30:26Z PAPER reversal_z3_h24: EXIT CMG time @ 36.82 (-0.89%); EXIT MDLZ time @ 63.11 (-0.24%); EXIT NFLX stop @ 59.01 (-1.45%); ENTRY META x5 @ 658.55 (z -3.47), stop 648.59, exit by 14:30
