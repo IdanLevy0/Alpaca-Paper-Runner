@@ -402,8 +402,76 @@
    0.003982214327329635
   ]
  },
- "done_slots": [],
- "positions": [],
+ "done_slots": [
+  11
+ ],
+ "positions": [
+  {
+   "sym": "CMG",
+   "qty": 102,
+   "entry": 37.152451,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-14T15:30:53Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-14T17:30:00Z",
+   "stop": 36.53129881467268,
+   "stop_order_id": "95ea0971-7068-42df-9dc2-67d298969f93",
+   "z": -6.09
+  },
+  {
+   "sym": "MDLZ",
+   "qty": 60,
+   "entry": 63.26,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-14T15:30:53Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-14T17:30:00Z",
+   "stop": 62.710502903102295,
+   "stop_order_id": "5db5e6eb-c519-4e25-9143-a7535c2c5cfc",
+   "z": -5.48
+  },
+  {
+   "sym": "NFLX",
+   "qty": 63,
+   "entry": 59.88,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-14T15:30:53Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-14T17:30:00Z",
+   "stop": 58.996681043351224,
+   "stop_order_id": "f594ee18-8ef1-4658-b225-a778961f1b2e",
+   "z": -4.94
+  },
+  {
+   "sym": "GILD",
+   "qty": 23,
+   "entry": 160.9,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-14T15:30:53Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-14T17:30:00Z",
+   "stop": 159.17682671690147,
+   "stop_order_id": "4e55d0c6-bfe7-4bec-b357-e088b02c52ca",
+   "z": -4.81
+  },
+  {
+   "sym": "GM",
+   "qty": 45,
+   "entry": 83.51,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-14T15:30:53Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-14T17:30:00Z",
+   "stop": 82.34220103145448,
+   "stop_order_id": "758a0327-5fda-480c-a636-ec3fd53690b0",
+   "z": -3.99
+  }
+ ],
  "closed": [],
  "halted": false,
  "summary_written": false
