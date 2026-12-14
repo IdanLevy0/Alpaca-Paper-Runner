@@ -1,4 +1,3 @@
-2026-12-12T20:50:30Z PAPER ERROR ConnectTimeout: HTTPSConnectionPool(host='data.alpaca.markets', port=443): Max retries exceeded with url: /v1beta3/crypto/us/bars?symbols=BTC%2FUSD&timeframe=4Hour&start=2026-09-02T04%3A50%3A30Z&limit=10000&sort=asc (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.alpaca.markets', port=443) at 0x7f8bb9a75
 2026-12-12T20:55:19Z PAPER ERROR ConnectTimeout: HTTPSConnectionPool(host='data.alpaca.markets', port=443): Max retries exceeded with url: /v1beta3/crypto/us/bars?symbols=BTC%2FUSD&timeframe=4Hour&start=2026-09-02T04%3A55%3A19Z&limit=10000&sort=asc (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.alpaca.markets', port=443) at 0x7fea5ba02
 2026-12-12T21:00:27Z PAPER ERROR ConnectTimeout: HTTPSConnectionPool(host='data.alpaca.markets', port=443): Max retries exceeded with url: /v1beta3/crypto/us/bars?symbols=BTC%2FUSD&timeframe=4Hour&start=2026-09-02T05%3A00%3A27Z&limit=10000&sort=asc (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.alpaca.markets', port=443) at 0x7efe6cac9
 2026-12-12T21:05:17Z PAPER ERROR ConnectTimeout: HTTPSConnectionPool(host='data.alpaca.markets', port=443): Max retries exceeded with url: /v1beta3/crypto/us/bars?symbols=BTC%2FUSD&timeframe=4Hour&start=2026-09-02T05%3A05%3A17Z&limit=10000&sort=asc (Caused by ConnectTimeoutError(<HTTPSConnection(host='data.alpaca.markets', port=443) at 0x7f41012c1
@@ -498,3 +497,4 @@
 2026-12-14T14:00:29Z PAPER breakout_trend: flat, bar 2026-12-14T08:00:00Z already checked
 2026-12-14T14:05:26Z PAPER breakout_trend: flat, bar 2026-12-14T08:00:00Z already checked
 2026-12-14T14:10:25Z PAPER breakout_trend: flat, bar 2026-12-14T08:00:00Z already checked
+2026-12-14T14:15:23Z PAPER breakout_trend: flat, bar 2026-12-14T08:00:00Z already checked
