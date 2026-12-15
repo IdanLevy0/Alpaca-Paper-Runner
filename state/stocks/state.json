@@ -447,19 +447,6 @@
    "z": -3.64
   },
   {
-   "sym": "AXP",
-   "qty": 12,
-   "entry": 294.821667,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-15T15:30:32Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-15T17:30:00Z",
-   "stop": 291.93326715017895,
-   "stop_order_id": "abf72d01-606b-4bd7-ab1a-3b75c20645d1",
-   "z": -3.51
-  },
-  {
    "sym": "DAL",
    "qty": 46,
    "entry": 80.89,
@@ -473,7 +460,13 @@
    "z": -3.28
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "sym": "AXP",
+   "ret": -0.009842109060457793,
+   "pnl": -34.8200039999997
+  }
+ ],
  "halted": false,
  "summary_written": false
 }
