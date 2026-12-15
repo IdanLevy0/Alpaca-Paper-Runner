@@ -404,67 +404,35 @@
  },
  "done_slots": [
   11,
-  23
+  23,
+  35
  ],
- "positions": [
-  {
-   "sym": "BKNG",
-   "qty": 25,
-   "entry": 148.0644,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-15T15:30:32Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-15T17:30:00Z",
-   "stop": 145.65611139828385,
-   "stop_order_id": "1ab82d75-e3a5-44e4-a204-1a7142aa35c0",
-   "z": -5.36
-  },
-  {
-   "sym": "PFE",
-   "qty": 139,
-   "entry": 26.768993,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-15T15:30:32Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-15T17:30:00Z",
-   "stop": 26.512874298966846,
-   "stop_order_id": "a26023e3-f83d-455a-a0ce-a2e1228e2876",
-   "z": -4.36
-  },
-  {
-   "sym": "BRK.B",
-   "qty": 6,
-   "entry": 555.21,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-15T15:30:32Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-15T17:30:00Z",
-   "stop": 551.9405387494712,
-   "stop_order_id": "fbbdd8df-a1f3-4756-9553-c5bbce50b286",
-   "z": -3.64
-  },
-  {
-   "sym": "DAL",
-   "qty": 46,
-   "entry": 80.89,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-15T15:30:32Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-15T17:30:00Z",
-   "stop": 79.5150404411314,
-   "stop_order_id": "b529bf58-efd3-45d5-80ad-360281341793",
-   "z": -3.28
-  }
- ],
+ "positions": [],
  "closed": [
   {
    "sym": "AXP",
    "ret": -0.009842109060457793,
    "pnl": -34.8200039999997
+  },
+  {
+   "sym": "BKNG",
+   "ret": -0.010633210954152372,
+   "pnl": -39.35999999999993
+  },
+  {
+   "sym": "PFE",
+   "ret": -0.0018302145321641428,
+   "pnl": -6.810026999999916
+  },
+  {
+   "sym": "BRK.B",
+   "ret": -0.002161344356189643,
+   "pnl": -7.200000000000273
+  },
+  {
+   "sym": "DAL",
+   "ret": -0.002225244158734152,
+   "pnl": -8.280000000000314
   }
  ],
  "halted": false,
