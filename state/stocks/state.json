@@ -404,24 +404,17 @@
  },
  "done_slots": [
   11,
-  23
+  23,
+  35
  ],
- "positions": [
+ "positions": [],
+ "closed": [
   {
    "sym": "ACN",
-   "qty": 17,
-   "entry": 213.922941,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-16T15:30:24Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-16T17:30:00Z",
-   "stop": 209.22572344010393,
-   "stop_order_id": "399b4e36-a29b-4385-912e-b34102d1014a",
-   "z": -3.53
+   "ret": 0.011906432232529962,
+   "pnl": 43.30000299999983
   }
  ],
- "closed": [],
  "halted": false,
  "summary_written": false
 }
