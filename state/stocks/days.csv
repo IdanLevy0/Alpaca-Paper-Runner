@@ -21,3 +21,4 @@ date,trades,wins,avg_ret_pct,pnl_usd,strategy
 2026-12-11,2,2,0.185,11.88,reversal_z3_h24
 2026-12-14,6,1,-0.783,-178.35,reversal_z3_h24
 2026-12-15,5,0,-0.534,-96.47,reversal_z3_h24
+2026-12-16,1,1,1.191,43.3,reversal_z3_h24
