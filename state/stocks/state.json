@@ -404,24 +404,17 @@
  },
  "done_slots": [
   11,
-  23
+  23,
+  35
  ],
- "positions": [
+ "positions": [],
+ "closed": [
   {
    "sym": "NKE",
-   "qty": 117,
-   "entry": 32.35,
-   "entry_slot": 12,
-   "exit_slot": 36,
-   "entry_time": "2026-12-18T15:30:32Z",
-   "decision_time": "10:30",
-   "exit_at": "2026-12-18T17:30:00Z",
-   "stop": 31.877458585826048,
-   "stop_order_id": "23be3c1d-c7e7-4d21-a05c-030dcdce3bf2",
-   "z": -3.0
+   "ret": 0.011109799072642756,
+   "pnl": 42.050033999999506
   }
  ],
- "closed": [],
  "halted": false,
  "summary_written": false
 }
