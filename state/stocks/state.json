@@ -402,8 +402,24 @@
    0.003855489076377328
   ]
  },
- "done_slots": [],
- "positions": [],
+ "done_slots": [
+  11
+ ],
+ "positions": [
+  {
+   "sym": "TGT",
+   "qty": 23,
+   "entry": 159.04,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-21T15:30:24Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-21T17:30:00Z",
+   "stop": 156.80229854329767,
+   "stop_order_id": "e39dbf13-7fa1-4bd2-8663-862c1eddea18",
+   "z": -6.8
+  }
+ ],
  "closed": [],
  "halted": false,
  "summary_written": false
