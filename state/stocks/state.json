@@ -402,8 +402,24 @@
    0.003818464033053162
   ]
  },
- "done_slots": [],
- "positions": [],
+ "done_slots": [
+  11
+ ],
+ "positions": [
+  {
+   "sym": "MO",
+   "qty": 50,
+   "entry": 75.7102,
+   "entry_slot": 12,
+   "exit_slot": 36,
+   "entry_time": "2026-12-22T15:30:35Z",
+   "decision_time": "10:30",
+   "exit_at": "2026-12-22T17:30:00Z",
+   "stop": 74.95615110680374,
+   "stop_order_id": "12cf807b-df01-464d-9558-b6f5eb5a6a2d",
+   "z": -3.18
+  }
+ ],
  "closed": [],
  "halted": false,
  "summary_written": false
