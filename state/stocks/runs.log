@@ -1,4 +1,3 @@
-2026-12-02T15:15:27Z PAPER reversal_z3_h24: 0 open, watching
 2026-12-02T15:20:25Z PAPER reversal_z3_h24: 0 open, watching
 2026-12-02T15:25:26Z PAPER reversal_z3_h24: 0 open, watching
 2026-12-02T15:30:34Z PAPER reversal_z3_h24: ENTRY F x329 @ 11.96 (z -4.55), stop 11.81, exit by 12:30; ENTRY GOOG x13 @ 288.46 (z -3.02), stop 283.42, exit by 12:30
@@ -1498,3 +1497,4 @@
 2026-12-28T19:15:20Z PAPER reversal_z3_h24: 0 open, watching
 2026-12-28T19:20:24Z PAPER reversal_z3_h24: 0 open, watching
 2026-12-28T19:25:21Z PAPER reversal_z3_h24: 0 open, watching
+2026-12-28T19:30:33Z PAPER reversal_z3_h24: 14:30 decision: no stock past the trigger (closest: KMI z=-0.47, needs <= -3)
