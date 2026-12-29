@@ -402,7 +402,9 @@
    0.0036448280227817497
   ]
  },
- "done_slots": [],
+ "done_slots": [
+  11
+ ],
  "positions": [],
  "closed": [],
  "halted": false,
