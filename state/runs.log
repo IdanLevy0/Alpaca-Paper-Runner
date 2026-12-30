@@ -1,4 +1,3 @@
-2026-12-28T18:55:16Z PAPER breakout_trend: flat, bar 2026-12-28T12:00:00Z already checked
 2026-12-28T19:00:33Z PAPER breakout_trend: flat, bar 2026-12-28T12:00:00Z already checked
 2026-12-28T19:05:18Z PAPER breakout_trend: flat, bar 2026-12-28T12:00:00Z already checked
 2026-12-28T19:10:18Z PAPER breakout_trend: flat, bar 2026-12-28T12:00:00Z already checked
@@ -498,3 +497,4 @@
 2026-12-30T11:50:23Z PAPER breakout_trend: flat, bar 2026-12-30T04:00:00Z already checked
 2026-12-30T11:55:16Z PAPER breakout_trend: flat, bar 2026-12-30T04:00:00Z already checked
 2026-12-30T12:00:23Z PAPER breakout_trend: flat, no signal on 2026-12-30T08:00:00Z | close 48,628 | 20-bar high 50,313 (needs +3.5%) | above SMA200 49,560: no, 1.9% below
+2026-12-30T12:05:18Z PAPER breakout_trend: flat, bar 2026-12-30T08:00:00Z already checked
