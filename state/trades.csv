@@ -1,0 +1,2 @@
+strategy,entry_time,entry,exit_time,exit,reason,qty,ret_pct
+breakout_trend,2026-12-31T04:00:23Z,51153.59,2026-12-31T16:10:17Z,49370.08,stop,0.458202194,-3.487

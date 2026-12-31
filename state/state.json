@@ -1,19 +1,8 @@
 {
-  "in_trade": true,
+  "in_trade": false,
   "last_signal_bar": "2026-12-31T00:00:00Z",
   "entries": {
     "2026-12-31": 1
   },
-  "strategy": "breakout_trend",
-  "entry_time": "2026-12-31T04:00:23Z",
-  "entry": 51153.590316761,
-  "qty": 0.458202194,
-  "stop": 49391.007821104526,
-  "target": null,
-  "max_bars": null,
-  "peak_close": 51207.25,
-  "entry_bar_t": "2026-12-31T04:00:00Z",
-  "stop_order_id": "da84ddf8-1f77-4d97-a6b5-1a60ec0f2995",
-  "last_check": "2026-12-31T16:05:17Z",
-  "last_manage_bar": "2026-12-31T12:00:00Z"
+  "last_check": "2026-12-31T16:10:17Z"
 }
