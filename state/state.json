@@ -11,8 +11,9 @@
   "stop": 49391.007821104526,
   "target": null,
   "max_bars": null,
-  "peak_close": 51153.590316761,
+  "peak_close": 51207.25,
   "entry_bar_t": "2026-12-31T04:00:00Z",
   "stop_order_id": "da84ddf8-1f77-4d97-a6b5-1a60ec0f2995",
-  "last_check": "2026-12-31T07:55:20Z"
+  "last_check": "2026-12-31T08:00:22Z",
+  "last_manage_bar": "2026-12-31T04:00:00Z"
 }
