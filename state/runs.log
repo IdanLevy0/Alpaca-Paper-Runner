@@ -1,4 +1,3 @@
-2026-12-31T07:10:19Z PAPER breakout_trend: holding, stop 49391.01
 2026-12-31T07:15:19Z PAPER breakout_trend: holding, stop 49391.01
 2026-12-31T07:20:17Z PAPER breakout_trend: holding, stop 49391.01
 2026-12-31T07:25:18Z PAPER breakout_trend: holding, stop 49391.01
@@ -498,3 +497,4 @@
 2027-01-02T00:10:24Z PAPER breakout_trend: flat, bar 2027-01-01T20:00:00Z already checked
 2027-01-02T00:15:17Z PAPER breakout_trend: flat, bar 2027-01-01T20:00:00Z already checked
 2027-01-02T00:20:17Z PAPER breakout_trend: flat, bar 2027-01-01T20:00:00Z already checked
+2027-01-02T00:25:20Z PAPER breakout_trend: flat, bar 2027-01-01T20:00:00Z already checked
